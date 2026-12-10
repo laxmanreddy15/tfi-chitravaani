@@ -7,8 +7,17 @@
     "lyricist": "Madhan Karky",
     "cast": "Prabhas, Rana Daggubati, Anushka Shetty, Tamannaah Bhatia, Sathyaraj, Nassar, Ramya Krishna",
     "release_year": 2015,
-    "songs_list": ["Manohari", "Dheevara", "Pacha Bottasi", "Nippule Swasaga", "Oka Oori Katha"],
-    "awards": ["National Film Award for Best Feature Film", "National Film Award for Best Special Effects"],
+    "songs_list": [
+      "Manohari",
+      "Dheevara",
+      "Pacha Bottasi",
+      "Nippule Swasaga",
+      "Oka Oori Katha"
+    ],
+    "awards": [
+      "National Film Award for Best Feature Film",
+      "National Film Award for Best Special Effects"
+    ],
     "imdb_rating": 8.0,
     "interesting_facts": "First Indian film nominated for Saturn Awards. Highest grossing Telugu film at the time.",
     "wikipedia_links": {
@@ -16,6 +25,4737 @@
       "director": "https://en.wikipedia.org/wiki/S._S._Rajamouli",
       "music_director": "https://en.wikipedia.org/wiki/M._M._Keeravani",
       "lead_actor": "https://en.wikipedia.org/wiki/Prabhas"
+    }
+  },
+  {
+    "movie_name": "Nuvve Kavali",
+    "director": "K. Vijaya Bhaskar",
+    "producer": "Ramoji RaoSravanthi Ravi Kishore",
+    "music_director": "Koti",
+    "lyricist": "",
+    "cast": "TarunRicha PallodSai KiranVarsha",
+    "release_year": 2000,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Nuvve Kavali(transl.I want only you) is a 2000 IndianTelugu-languageromance filmdirected byK. Vijaya Bhaskarand produced byRamoji RaounderUshakiran Movies.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Nuvve_Kavali",
+      "director": "https://en.wikipedia.org/wiki/K._Vijaya_Bhaskar",
+      "music_director": "https://en.wikipedia.org/wiki/Koti_(composer)",
+      "lead_actor": "https://en.wikipedia.org/wiki/Tarun_(Telugu_actor)"
+    }
+  },
+  {
+    "movie_name": "Kalisundam Raa",
+    "director": "Udayasankar",
+    "producer": "D. Suresh BabuD. Rama Naidu(presents)",
+    "music_director": "S. A. Rajkumar",
+    "lyricist": "",
+    "cast": "VenkateshSimranK. Viswanath",
+    "release_year": 2000,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Kalisundham Raa(transl.Come, Let's Be Together) is a 2000 IndianTelugu-languageromanticfamily drama film directed byK. Udayasankarand produced byD.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Kalisundam_Raa",
+      "director": "https://en.wikipedia.org/wiki/Director_Udayasankar",
+      "music_director": "https://en.wikipedia.org/wiki/S._A._Rajkumar",
+      "lead_actor": "https://en.wikipedia.org/wiki/Venkatesh_(actor)"
+    }
+  },
+  {
+    "movie_name": "Jayam Manadera",
+    "director": "N. Shankar",
+    "producer": "D. Suresh Babu",
+    "music_director": "Vandemataram Srinivas",
+    "lyricist": "",
+    "cast": "VenkateshSoundaryaBhanupriya",
+    "release_year": 2000,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Jayam Manadera(transl.Victory is Ours) is a 2000 IndianTelugu-languageaction drama filmdirected byN. Shankarand produced byD.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Jayam_Manadera",
+      "director": "https://en.wikipedia.org/wiki/N._Shankar",
+      "music_director": "https://en.wikipedia.org/wiki/Vandemataram_Srinivas",
+      "lead_actor": "https://en.wikipedia.org/wiki/Venkatesh_(actor)"
+    }
+  },
+  {
+    "movie_name": "Nuvvu Vastavani",
+    "director": "V. R. Prathap",
+    "producer": "R. B. Choudary",
+    "music_director": "S. A. Rajkumar",
+    "lyricist": "",
+    "cast": "Nagarjuna AkkineniSimran",
+    "release_year": 2000,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Nuvvu Vasthavani(transl.So that you would come) is a 2000 IndianTelugu-languageromance film,  directed by V. Prathap, written byEzhil, and produced byR.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Nuvvu_Vastavani",
+      "director": "",
+      "music_director": "https://en.wikipedia.org/wiki/S._A._Rajkumar",
+      "lead_actor": "https://en.wikipedia.org/wiki/Nagarjuna_(actor)"
+    }
+  },
+  {
+    "movie_name": "Kshemamga Velli Labhamga Randi",
+    "director": "Raja Vannem Reddy",
+    "producer": "M. V. LakshmiA. Mohan(presents)",
+    "music_director": "Vandemataram Srinivas",
+    "lyricist": "",
+    "cast": "SrikanthRajendra PrasadBrahmanandamRamya KrishnaRojaPreethiKovai Sarala",
+    "release_year": 2000,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Kshemamga Velli Labhamga Randi(transl.Go safe and come back prosperous) is a 2000Telugu-languagecomedy filmdirected by Raja Vannem Reddy. The film features anensemble castofSrikanth,Rajendra Prasad,Brahmanandam,Ramya Krishna,Roja,PreethiandKovai Sarala, with music composed byVandemataram Srinivas.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Kshemamga_Velli_Labhamga_Randi",
+      "director": "",
+      "music_director": "https://en.wikipedia.org/wiki/Vandemataram_Srinivas",
+      "lead_actor": "https://en.wikipedia.org/wiki/Srikanth_(Telugu_actor)"
+    }
+  },
+  {
+    "movie_name": "Chitram",
+    "director": "Teja",
+    "producer": "Ramoji Rao",
+    "music_director": "R. P. Patnaik",
+    "lyricist": "",
+    "cast": "Uday KiranReema Sen",
+    "release_year": 2000,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Chitram(transl.Picture) is a 2000 IndianTelugu-languageromantic comedyfilm written and directed byTeja. The film stars debutantsUday KiranandReema Senin the lead roles.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Chitram",
+      "director": "https://en.wikipedia.org/wiki/Teja_(film_director)",
+      "music_director": "https://en.wikipedia.org/wiki/R._P._Patnaik",
+      "lead_actor": "https://en.wikipedia.org/wiki/Uday_Kiran"
+    }
+  },
+  {
+    "movie_name": "Devullu",
+    "director": "Kodi Ramakrishna",
+    "producer": "Chegondi HaribabuKaratam Rambabu",
+    "music_director": "Vandemataram Srinivas",
+    "lyricist": "",
+    "cast": "Babloo PrithiveerajRaasiSumanSrikanthRajendra PrasadLaya",
+    "release_year": 2000,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Devullu(transl.Gods) is a 2000Telugu-languagesupernatural filmdirected byKodi Ramakrishna. It starsPrithvi,Raasi, Master Nandan, Baby Nitya, whileSuman,Srikanth,Rajendra Prasad,Ramya Krishna,Layawere in supporting roles and music was composed byVandemataram Srinivas.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Devullu",
+      "director": "https://en.wikipedia.org/wiki/Kodi_Ramakrishna",
+      "music_director": "https://en.wikipedia.org/wiki/Vandemataram_Srinivas",
+      "lead_actor": "https://en.wikipedia.org/wiki/Babloo_Prithiveeraj"
+    }
+  },
+  {
+    "movie_name": "Chala Bagundi",
+    "director": "E. V. V. Satyanarayana",
+    "producer": "E. V. V. Satyanarayana",
+    "music_director": "Koti",
+    "lyricist": "",
+    "cast": "SrikanthVadde NaveenMalavikaAsha Saini",
+    "release_year": 2000,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Chala Bagundiis a 2000 Indian Telugu-language film directed and produced byE. Satyanarayana.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Chala_Bagundi",
+      "director": "https://en.wikipedia.org/wiki/E._V._V._Satyanarayana",
+      "music_director": "https://en.wikipedia.org/wiki/Koti_(composer)",
+      "lead_actor": "https://en.wikipedia.org/wiki/Srikanth_(Telugu_actor)"
+    }
+  },
+  {
+    "movie_name": "Annayya",
+    "director": "",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "Chiranjeevi,Ravi Teja,Soundarya,Simran,Sharath Babu",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Annayya(lit.'elder brother') may refer to:",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Annayya_(2000_film)",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Postman",
+    "director": "",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "Mohan Babu,Soundarya,Raasi",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Amail carrier, also referred to as amailman,mailperson,postal carrier,postman,postperson,person of post,letter carrier(inAmerican English), or colloquiallypostie(in Australia,Canada,New Zealand,and the United Kingdom),is an employee of apost officeor postal service who deliversmailandparcel postto residences and businesses. The term \"mail carrier\" came to be used as a gender-neutral substitute for \"mailman\" soon after women began performing the job.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Postman_(2000_film)",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Vamsoddharakudu",
+    "director": "Sarath",
+    "producer": "M. S. ReddyT. Subbarami Reddy(presents)",
+    "music_director": "Koti",
+    "lyricist": "",
+    "cast": "Nandamuri BalakrishnaKrishnam RajuSakshi ShivanandRamya Krishna",
+    "release_year": 2000,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Vamsoddharakudu(transl.Heir) is a 2000 IndianTelugu-languagedrama filmdirected by Sarath. It starsNandamuri Balakrishna,Ramya Krishna,Sakshi Shivanand,Krishnam Rajuwith music composed byKoti.It was produced byM.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Vamsoddharakudu",
+      "director": "",
+      "music_director": "https://en.wikipedia.org/wiki/Koti_(composer)",
+      "lead_actor": "https://en.wikipedia.org/wiki/Nandamuri_Balakrishna"
+    }
+  },
+  {
+    "movie_name": "Sammakka Sarakka",
+    "director": "Dasari Narayana Rao",
+    "producer": "Dasari Narayana Rao",
+    "music_director": "Vandemataram Srinivas",
+    "lyricist": "",
+    "cast": "RojaRamya KrishnaDasari Narayana RaoPrakash Raj",
+    "release_year": 2000,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Sammakka Sarakkais a 2000 Indian Telugu-language action drama film directed byDasari Narayana Raostarring himself,Roja,Ramya KrishnaandPrakash Raj. The film began production in 1999 but was stalled because ofDasari Narayana Rao'sPichodi Chetilo Raayi(1999).Ramya Krishnahad not received remuneration for the film, so she left the film and the duration of her role was shortened.The filming was held at Talakona forests.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Sammakka_Sarakka",
+      "director": "https://en.wikipedia.org/wiki/Dasari_Narayana_Rao",
+      "music_director": "https://en.wikipedia.org/wiki/Vandemataram_Srinivas",
+      "lead_actor": "https://en.wikipedia.org/wiki/Roja_(actress)"
+    }
+  },
+  {
+    "movie_name": "Manasu Paddanu Kaani",
+    "director": "K. Veeru",
+    "producer": "B. Vinobha Goud",
+    "music_director": "K. Veeru",
+    "lyricist": "",
+    "cast": "VenuRaasiRamya Krishna",
+    "release_year": 2000,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Manasu Paddanu Kaaniis a 2000 IndianTelugu-languageromanticdrama filmproduced by Vinobha Goud and directed by K. The film featuresVenu,Ramya KrishnaandRaasiin lead roles.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Manasu_Paddanu_Kaani",
+      "director": "",
+      "music_director": "",
+      "lead_actor": "https://en.wikipedia.org/wiki/Venu_Thottempudi"
+    }
+  },
+  {
+    "movie_name": "Yuvaraju",
+    "director": "",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "Mahesh Babu,Simran,Sakshi Shivanand",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Yuvarajumay refer to these Indian films:",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Yuvaraju_(2000_film)",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Badri",
+    "director": "",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "Pawan Kalyan,Ameesha Patel,Renu Desai,Prakash Raj",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Badri_(2000_film)",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Manoharam",
+    "director": "",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "Jagapathi Babu,Laya,Prakash Raj",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Manoharammay refer to:",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Manoharam_(2000_film)",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Yuvakudu",
+    "director": "A. Karunakaran",
+    "producer": "NagarjunaN. Sudhakar Reddy",
+    "music_director": "Mani Sharma",
+    "lyricist": "",
+    "cast": "SumanthBhumika ChawlaJayasudha",
+    "release_year": 2000,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Yuvakudu(transl.Young man) is a 2000 IndianTelugu-languageromantic drama filmreleased on May 18, 2000. It was produced byAkkineni Nagarjunaand N.Sudhakar Reddy, and directed byA.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Yuvakudu",
+      "director": "https://en.wikipedia.org/wiki/A._Karunakaran",
+      "music_director": "https://en.wikipedia.org/wiki/Mani_Sharma",
+      "lead_actor": "https://en.wikipedia.org/wiki/Sumanth"
+    }
+  },
+  {
+    "movie_name": "Okkadu Chalu",
+    "director": "Ravi Raja Pinisetty",
+    "producer": "Sri Vaishnavi Creations",
+    "music_director": "Koti",
+    "lyricist": "",
+    "cast": "RajasekharVishnuvardhanSureshRambhaSanghavi",
+    "release_year": 2000,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Okkadu Chalu(transl.'One man is enough') is a 2000 IndianTelugu-languageaction drama filmwritten and directed byRavi Raja Pinisettyand produced by Sri Vaishnavi Creations.The film starsRajasekhar,Vishnuvardhan,Suresh,Rambha, andSanghaviin key roles. The music was composed byKoti, and cinematography was handled by Ram Pinisetty.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Okkadu_Chalu",
+      "director": "https://en.wikipedia.org/wiki/Ravi_Raja_Pinisetty",
+      "music_director": "https://en.wikipedia.org/wiki/Koti_(composer)",
+      "lead_actor": "https://en.wikipedia.org/wiki/Rajasekhar_(actor)"
+    }
+  },
+  {
+    "movie_name": "Maa Pelliki Randi",
+    "director": "Muppalaneni Shiva",
+    "producer": "N R Anuradha DeviJasthi Phanindra Kumar",
+    "music_director": "S. A. Rajkumar",
+    "lyricist": "",
+    "cast": "J. D. ChakravarthySakshi Sivanand",
+    "release_year": 2000,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Maa Pelliki Randi(transl.Come to my marriage!) is a 2000 IndianTelugu-languagedrama film, starringJ. ChakravarthyandSakshi Sivanand, the film had a good run upon release.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Maa_Pelliki_Randi",
+      "director": "https://en.wikipedia.org/wiki/Muppalaneni_Shiva",
+      "music_director": "https://en.wikipedia.org/wiki/S._A._Rajkumar",
+      "lead_actor": "https://en.wikipedia.org/wiki/J._D._Chakravarthy"
+    }
+  },
+  {
+    "movie_name": "Goppinti Alludu",
+    "director": "E. V. V. Satyanarayana",
+    "producer": "Nandamuri Rama Krishna",
+    "music_director": "Koti",
+    "lyricist": "",
+    "cast": "Nandamuri BalakrishnaSimranSanghaviSadhika",
+    "release_year": 2000,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Goppinti Alludu(transl.Great Family's Son-in-Law) is a 2000Telugu-languagecomedy film, produced by Nandamuri Rama Krishna onRamakrishna Cine Studiosbanner and directed byE. Satyanarayana.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Goppinti_Alludu",
+      "director": "https://en.wikipedia.org/wiki/E._V._V._Satyanarayana",
+      "music_director": "https://en.wikipedia.org/wiki/Koti_(composer)",
+      "lead_actor": "https://en.wikipedia.org/wiki/Nandamuri_Balakrishna"
+    }
+  },
+  {
+    "movie_name": "Pelli Sambandham",
+    "director": "K. Raghavendra Rao",
+    "producer": "K. Raghavendra RaoC. Aswini Dutt",
+    "music_director": "S. A. Rajkumar",
+    "lyricist": "",
+    "cast": "Akkineni Nageswara RaoSumanthSakshi ShivanandSanghavi",
+    "release_year": 2000,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Pelli Sambandham(transl.Marriage Alliance) is a 2000 IndianTelugu-languagecomedy-dramafilm, produced byC. Aswini Duttand K.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Pelli_Sambandham",
+      "director": "https://en.wikipedia.org/wiki/K._Raghavendra_Rao",
+      "music_director": "https://en.wikipedia.org/wiki/S._A._Rajkumar",
+      "lead_actor": "https://en.wikipedia.org/wiki/Akkineni_Nageswara_Rao"
+    }
+  },
+  {
+    "movie_name": "Manasunna Maaraju",
+    "director": "Muthyala Subbaiah",
+    "producer": "D. V. V. DanayyaJ. Bhagavan",
+    "music_director": "Vandemataram Srinivas",
+    "lyricist": "",
+    "cast": "RajasekharLaya",
+    "release_year": 2000,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Manasunna Maarajuis a 2000 IndianTelugu-languagedrama filmdirected byMuthyala Subbaiah. The film starsDr.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Manasunna_Maaraju",
+      "director": "https://en.wikipedia.org/wiki/Muthyala_Subbaiah",
+      "music_director": "https://en.wikipedia.org/wiki/Vandemataram_Srinivas",
+      "lead_actor": "https://en.wikipedia.org/wiki/Rajasekhar_(actor)"
+    }
+  },
+  {
+    "movie_name": "Choosoddaam Randi",
+    "director": "Raja Vannem Reddy",
+    "producer": "Sunkara Madhu Murali",
+    "music_director": "M. M. Keeravani",
+    "lyricist": "",
+    "cast": "Jagapati BabuSrikanthRambha",
+    "release_year": 2000,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Choosoddaam Randi(transl.Come, Let's See) is a 2000 IndianTelugu-languagedrama filmdirected by Raja Vannem Reddy and produced by Sunkara Madhu Murali under the Melody Multimedia banner. It starsJagapati Babu,Srikanth, andRambhawith music composed byM.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Choosoddaam_Randi",
+      "director": "",
+      "music_director": "https://en.wikipedia.org/wiki/M._M._Keeravani",
+      "lead_actor": "https://en.wikipedia.org/wiki/Jagapati_Babu"
+    }
+  },
+  {
+    "movie_name": "Ninne Premistha",
+    "director": "R. R. Shinde",
+    "producer": "R. B. Choudary",
+    "music_director": "S. A. Rajkumar",
+    "lyricist": "",
+    "cast": "NagarjunaSrikanthSoundaryaRajendra Prasad",
+    "release_year": 2000,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Ninne Premistha(transl.I will Love You!) is a 2000 IndianTelugu-languageromance film, produced byR. Choudaryon the Super Good Films banner, directed by R.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Ninne_Premistha",
+      "director": "",
+      "music_director": "https://en.wikipedia.org/wiki/S._A._Rajkumar",
+      "lead_actor": "https://en.wikipedia.org/wiki/Nagarjuna_(actor)"
+    }
+  },
+  {
+    "movie_name": "Rayalaseema Ramanna Chowdary",
+    "director": "Suresh Krissna",
+    "producer": "Mohan Babu",
+    "music_director": "Mani Sharma",
+    "lyricist": "",
+    "cast": "Mohan BabuJayasudhaPremaPriya GillChandra Mohan",
+    "release_year": 2000,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Rayalaseema Ramanna Chowdaryis a 2000 Telugu-language film directed bySuresh Krissna.The film starsMohan Babu,Jayasudha,Prema,Priya GillandChandra Mohan. A man loses his land and sent away from his village.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Rayalaseema_Ramanna_Chowdary",
+      "director": "https://en.wikipedia.org/wiki/Suresh_Krissna",
+      "music_director": "https://en.wikipedia.org/wiki/Mani_Sharma",
+      "lead_actor": "https://en.wikipedia.org/wiki/Mohan_Babu"
+    }
+  },
+  {
+    "movie_name": "Azad",
+    "director": "Tirupathy Swami",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "Nagarjuna,Raghuvaran,Soundarya,Shilpa Shetty,Prakash Raj",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Azad_(2000_film)",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Ammo! Okato Tareekhu",
+    "director": "E. V. V. Satyanarayana",
+    "producer": "K. Chandrasekhar",
+    "music_director": "Vandemataram Srinivas",
+    "lyricist": "",
+    "cast": "SrikanthRaasiSureshMumtajSuryaPremaL. B. Sriram",
+    "release_year": 2000,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Okato Tareekhu(transl.Oh, no! It's first of the month) is a 2000 IndianTelugu-languageblack comedy filmwritten and directed byE.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Ammo!_Okato_Tareekhu",
+      "director": "https://en.wikipedia.org/wiki/E._V._V._Satyanarayana",
+      "music_director": "https://en.wikipedia.org/wiki/Vandemataram_Srinivas",
+      "lead_actor": "https://en.wikipedia.org/wiki/Srikanth_(Telugu_actor)"
+    }
+  },
+  {
+    "movie_name": "S. V. Krishna Reddy",
+    "director": "Rahman,Vijayashanti",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Satti Venkata Krishna Reddy(born 1 June 1961) is an Indian film director, screenwriter, composer, and actor known for his work inTelugu cinema. He has garnered three stateNandi Awardsand theFilmfare Best Telugu Director Award.He mostly directed films of the comedy genre.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/S._V._Krishna_Reddy",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Bachi",
+    "director": "Puri Jagannadh",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "Jagapathi Babu, Neelambari,Kota Srinivasa Rao,Prakash Raj",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Bachi(桴,枹; alsobatchi) are straightwoodensticks used onJapanesetaikodrums, and also theplectrum(written撥) for stringed instruments of Japanese origin such as theshamisenandbiwa. Drum bachi (桴,枹) are made in a wide variety of sizes and materials, as appropriate to the drum it will be used to play.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Bachi_(film)",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Kodi Ramakrishna",
+    "director": "Ramya Krishna,Raasi,Srikanth,Laya,Rajendra Prasad",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Kodi Ramakrishna(23 July 1949 – 22 February 2019) was an Indian film director, screenwriter, and actor, known for his work inTelugu cinema.Over a career spanning more than three decades, he directed over 100 films, a feat that established him as one of the most prolific and versatile filmmakers in the history of the industry.His body of work ranged from hard hitting social dramas and family entertainers to high-budget supernatural thrillers. He pioneered the use of advancedvisual effectsandCGIinSouth Indian cinema.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Kodi_Ramakrishna",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Chiru Navvutho",
+    "director": "G. Ram Prasad",
+    "producer": "Venkata Syam Prasad",
+    "music_director": "Mani Sharma",
+    "lyricist": "",
+    "cast": "VenuShaheen KhanPremaPrakash Raj",
+    "release_year": 2000,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Chirunavvutho(transl.With a Smile)is a 2000 IndianTelugu-language film directed by G. Ram Prasad, with a story written byTrivikram Srinivas.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Chiru_Navvutho",
+      "director": "",
+      "music_director": "https://en.wikipedia.org/wiki/Mani_Sharma",
+      "lead_actor": "https://en.wikipedia.org/wiki/Venu_Thottempudi"
+    }
+  },
+  {
+    "movie_name": "Durga",
+    "director": "R. K. Selvamani",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "Roja,Venu Thottempudi",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Durga(/ˈdʊərɡə/;Sanskrit:दुर्गा,lit.'The Inaccessible One, The Impenetrable One',IAST:Durgā[d̪urɡaː]) is one of the most importantdeitiesinHinduism.She is widely worshipped by the followers of the goddess-centric sect,Shaktism, regarded as the principal aspect ofMahadevi, theUltimate Realityin this sect.Durga has importance in other denominations likeShaivismandVaishnavism. She is associated with protection, strength, motherhood, destruction, and wars; her legends center around combating evils and demonic forces that threaten peace,dharmaand cosmic order, representing the power of good over evil.Durga is seen as a motherly figure and often depicted as a warrior, riding a lion or tiger, with many arms, each carrying a weapon and defeating demons.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Pottu_Amman_(film)",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Sakutumba Saparivaara Sametam",
+    "director": "S. V. Krishna Reddy",
+    "producer": "V. M. D. ReddyM. Mohan Gandhi Reddy",
+    "music_director": "S. V. Krishna Reddy",
+    "lyricist": "",
+    "cast": "Akkineni Nageswara RaoSrikanthJayalakshmiSuhasini ManiratnamRavi Teja",
+    "release_year": 2000,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Sakutumba Saparivaara Sametam(transl.Whole family together) is a 2000Telugu-languagedrama filmdirected byS. Krishna Reddy.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Sakutumba_Saparivaara_Sametam",
+      "director": "https://en.wikipedia.org/wiki/S._V._Krishna_Reddy",
+      "music_director": "",
+      "lead_actor": "https://en.wikipedia.org/wiki/Akkineni_Nageswara_Rao"
+    }
+  },
+  {
+    "movie_name": "Narasimha Naidu",
+    "director": "B. Gopal",
+    "producer": "M. V. Murali Krishna",
+    "music_director": "Mani Sharma",
+    "lyricist": "",
+    "cast": "Nandamuri BalakrishnaSimranPreeti JhangianiAsha Saini",
+    "release_year": 2001,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Narasimha Naiduis a 2001 IndianTelugu-languageaction drama filmdirected byB. Gopaland written by Chinni Krishna.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Narasimha_Naidu",
+      "director": "https://en.wikipedia.org/wiki/B._Gopal",
+      "music_director": "https://en.wikipedia.org/wiki/Mani_Sharma",
+      "lead_actor": "https://en.wikipedia.org/wiki/Nandamuri_Balakrishna"
+    }
+  },
+  {
+    "movie_name": "Nuvvu Naaku Nachav",
+    "director": "K. Vijaya Bhaskar",
+    "producer": "Sravanthi Ravi Kishore",
+    "music_director": "Koti",
+    "lyricist": "",
+    "cast": "VenkateshAarthi Agarwal",
+    "release_year": 2001,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Nuvvu Naaku Nachav(transl.I like you) is a 2001 IndianTelugu-languageromantic comedyfilm directed byK. Vijaya Bhaskarwho co-wrote the script withTrivikram Srinivas.Produced bySravanthi Ravi Kishoreunder theSri Sravanthi Moviesbanner, the film starsVenkateshandAarthi Agarwal, marking Agarwal's debut inTelugu cinema.The music was composed byKoti.The film follows Venky, a graduate fromAnakapalli, who moves toHyderabadand develops feelings for Nandini, the daughter of his father's friend, despite her being engaged, leading to a complex interplay of love and familial bonds.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Nuvvu_Naaku_Nachav",
+      "director": "https://en.wikipedia.org/wiki/K._Vijaya_Bhaskar",
+      "music_director": "https://en.wikipedia.org/wiki/Koti_(composer)",
+      "lead_actor": "https://en.wikipedia.org/wiki/Venkatesh_(actor)"
+    }
+  },
+  {
+    "movie_name": "Manasantha Nuvve",
+    "director": "V. N. Aditya",
+    "producer": "M. S. Raju",
+    "music_director": "R. P. Patnaik",
+    "lyricist": "",
+    "cast": "Uday KiranReema Sen",
+    "release_year": 2001,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Manasantha Nuvve(transl.My heart is full of/with you) is a 2001 IndianTelugu-languageromantic drama filmdirected byV. The film starsUday KiranandReema Senin the lead roles.It was written and produced byM.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Manasantha_Nuvve",
+      "director": "https://en.wikipedia.org/wiki/V._N._Aditya",
+      "music_director": "https://en.wikipedia.org/wiki/R._P._Patnaik",
+      "lead_actor": "https://en.wikipedia.org/wiki/Uday_Kiran"
+    }
+  },
+  {
+    "movie_name": "Nuvvu Nenu",
+    "director": "Teja",
+    "producer": "P. Kiran",
+    "music_director": "R. P. Patnaik",
+    "lyricist": "",
+    "cast": "Uday KiranAnita",
+    "release_year": 2001,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Nuvvu Nenu(transl.You and me) is a 2001 IndianTelugu-languageromantic dramafilm directed byTeja, who co-wrote the script withDasaradh. The film starsUday KiranandAnitain lead roles, withTanikella Bharani,Telangana Shakuntala,Sunil, andBanerjeein supporting roles.Nuvvu Nenumarked Anita's official acting debut.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Nuvvu_Nenu",
+      "director": "https://en.wikipedia.org/wiki/Teja_(film_director)",
+      "music_director": "https://en.wikipedia.org/wiki/R._P._Patnaik",
+      "lead_actor": "https://en.wikipedia.org/wiki/Uday_Kiran"
+    }
+  },
+  {
+    "movie_name": "Anandam",
+    "director": "Srinu Vaitla",
+    "producer": "Ramoji Rao",
+    "music_director": "Devi Sri Prasad",
+    "lyricist": "",
+    "cast": "AkashRekhaTanu RoyVenkat",
+    "release_year": 2001,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Anandam(transl.Happiness) is a 2001 IndianTelugu-languageromance film, directed bySrinu Vaitlaand starringAkash,Rekha,Tanu Roy, andVenkat. The music of the film was composed byDevi Sri Prasad.The film was a hit at the box office and ran for 200 days in two centers, 175 days in two centers and 100 days in all major centers.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Anandam",
+      "director": "https://en.wikipedia.org/wiki/Srinu_Vaitla",
+      "music_director": "https://en.wikipedia.org/wiki/Devi_Sri_Prasad",
+      "lead_actor": "https://en.wikipedia.org/wiki/Jai_Akash"
+    }
+  },
+  {
+    "movie_name": "Preminchu",
+    "director": "Boyina Subba Rao",
+    "producer": "D. Rama Naidu",
+    "music_director": "M. M. Srilekha",
+    "lyricist": "",
+    "cast": "LayaSai KiranRoopaMurali Mohan",
+    "release_year": 2001,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Preminchu(transl.Fall in love) is a 2001 IndianTelugu-languagedrama filmdirected by Boyina Subba Rao and produced byD. Rama Naidu.The film starsLayaandSai Kiranwith newcomer Roopa,Murali Mohan, andLakshmiin supporting roles.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Preminchu",
+      "director": "",
+      "music_director": "https://en.wikipedia.org/wiki/M._M._Srilekha",
+      "lead_actor": "https://en.wikipedia.org/wiki/Laya_(actress)"
+    }
+  },
+  {
+    "movie_name": "B. Gopal",
+    "director": "Nandamuri Balakrishna,Simran,K. Vishwanath",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Bejawada Gopalis an Indian film director who works inTelugu cinema. He has directed over 30 Telugu films, including successful films such asBobbili Raja,Lorry Driver,Assembly Rowdy,State Rowdy,Rowdy Inspector,Samarasimha Reddy,Narasimha Naidu,Indra,Maska.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/B._Gopal",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Devi Putrudu",
+    "director": "Kodi Ramakrishna",
+    "producer": "M. S. Raju",
+    "music_director": "Mani Sharma",
+    "lyricist": "",
+    "cast": "VenkateshSoundaryaAnjala Zaveri",
+    "release_year": 2001,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Devi Putrudu(transl.Son of Devi) is a 2001 IndianTelugu-languagefantasy-drama filmco-written and directed byKodi Ramakrishna. It was produced byM.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Devi_Putrudu",
+      "director": "https://en.wikipedia.org/wiki/Kodi_Ramakrishna",
+      "music_director": "https://en.wikipedia.org/wiki/Mani_Sharma",
+      "lead_actor": "https://en.wikipedia.org/wiki/Venkatesh_(actor)"
+    }
+  },
+  {
+    "movie_name": "Soori",
+    "director": "Sankara Kumar",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "J. D. Chakravarthy,Priyanka Upendra,Tanikella Bharani",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Sooriis a common South Indian name that may refer to :",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Soori_(2001_film)",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Priyamaina Neeku",
+    "director": "Balasekaran",
+    "producer": "R. B. Choudary",
+    "music_director": "Shiva Shankar",
+    "lyricist": "",
+    "cast": "TarunSivajiSnehaPreetha",
+    "release_year": 2001,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Priyamaina Neeku(transl.To You, My Dear) is a 2001 IndianTelugu-languageromantic comedyfilm written and directed byBalasekaran.The film starsTarun,Sivaji,Sneha(in her Telugu debut) andPreetha, whileAli,Venu MadhavandTanikella Bharaniplayed supporting roles. The film and the soundtrack received positive reviews upon release, and was a box office success.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Priyamaina_Neeku",
+      "director": "https://en.wikipedia.org/wiki/Balasekaran",
+      "music_director": "",
+      "lead_actor": "https://en.wikipedia.org/wiki/Tarun_Kumar"
+    }
+  },
+  {
+    "movie_name": "Ammo Bomma",
+    "director": "Relangi Narasimha Rao",
+    "producer": "D. Lata Mahesh",
+    "music_director": "Shanmuk",
+    "lyricist": "",
+    "cast": "Rajendra PrasadSumanSeemaUma",
+    "release_year": 2001,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Ammo Bomma(transl.My God! Doll!) is a 2001 IndianTelugu-languagehorror comedyfilm directed byRelangi Narasimha Rao.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Ammo_Bomma",
+      "director": "https://en.wikipedia.org/wiki/Relangi_Narasimha_Rao",
+      "music_director": "",
+      "lead_actor": "https://en.wikipedia.org/wiki/Rajendra_Prasad_(actor)"
+    }
+  },
+  {
+    "movie_name": "Murari",
+    "director": "Krishna Vamsi",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "Mahesh Babu,Sonali Bendre",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Murari(Sanskrit:मुरारि,romanized:Murāri,lit.'Slayer of Mura') is an epithet of the Hindu deityKrishna, referring to his act of slaying theasura, Mura. Murarimay also refer to:",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Murari_(2001_film)",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Budget Padmanabham",
+    "director": "S. V. Krishna Reddy",
+    "producer": "Grandi Narayana Rao (Babji)",
+    "music_director": "S. V. Krishna Reddy",
+    "lyricist": "",
+    "cast": "Jagapathi BabuRamya KrishnaRavi Teja",
+    "release_year": 2001,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Budget Padmanabhamis a 2001 IndianTelugu-languagecomedy film, produced by Grandi Narayana Rao under the Sri Dhanalakshmi Films banner and directed byS. Krishna Reddy.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Budget_Padmanabham",
+      "director": "https://en.wikipedia.org/wiki/S._V._Krishna_Reddy",
+      "music_director": "",
+      "lead_actor": "https://en.wikipedia.org/wiki/Jagapathi_Babu"
+    }
+  },
+  {
+    "movie_name": "Deevinchandi",
+    "director": "Muthyala Subbaiah",
+    "producer": "Ramoji Rao",
+    "music_director": "S. A. Rajkumar",
+    "lyricist": "",
+    "cast": "SrikanthRaasiMalavika",
+    "release_year": 2001,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Deevinchandiis a 2001 IndianTelugu languagefilm directed by  Muthyala Subbaiah and produced byRamoji RaounderUshakiran Movies. The film starsSrikanth,RaasiandMalavika.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Deevinchandi",
+      "director": "",
+      "music_director": "https://en.wikipedia.org/wiki/S._A._Rajkumar",
+      "lead_actor": "https://en.wikipedia.org/wiki/Meka_Srikanth"
+    }
+  },
+  {
+    "movie_name": "Railway Coolie",
+    "director": "Kodi Ramakrishna",
+    "producer": "D. Sudhakar RajuEdida Raja",
+    "music_director": "Sirpy",
+    "lyricist": "",
+    "cast": "MammoottyMeenaHarish KumarRoja",
+    "release_year": 2001,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Railway Coolieis a 2001 IndianTelugu-languageaction crime filmdirected byKodi Ramakrishnaand starringMammootty,Meena,Harish KumarandRoja.The film is a remake of the 1975 Hindi filmDeewaar. The third schedule of the film took place at the end of April 1993 in Visakhapatnam.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Railway_Coolie",
+      "director": "https://en.wikipedia.org/wiki/Kodi_Ramakrishna",
+      "music_director": "https://en.wikipedia.org/wiki/Sirpy",
+      "lead_actor": "https://en.wikipedia.org/wiki/Mammootty"
+    }
+  },
+  {
+    "movie_name": "Kushi",
+    "director": "S. J. Suryah",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "Pawan Kalyan,Bhoomika Chawla,Mumtaj",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "KhushiorKushimay refer to:",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Kushi_(Telugu_film)",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Ammayi Kosam",
+    "director": "Muppalaneni Shiva",
+    "producer": "Pokuri Baburao",
+    "music_director": "Vandematharam Srinivas",
+    "lyricist": "",
+    "cast": "Ravi TejaSai KumarMeenaVineethAliSiva Reddy",
+    "release_year": 2001,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Ammayi Kosam(transl.For the girl) is a 2001 IndianTelugu-languagedrama filmproduced by Pokuri Baburao and directed byMuppalaneni Shiva. This film starsRavi Teja,Meena,Sai Kumar,Vineeth,Ali, andSiva Reddyin the main roles.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Ammayi_Kosam",
+      "director": "https://en.wikipedia.org/wiki/Muppalaneni_Shiva",
+      "music_director": "",
+      "lead_actor": "https://en.wikipedia.org/wiki/Ravi_Teja"
+    }
+  },
+  {
+    "movie_name": "Udayasankar",
+    "director": "Venkatesh,Simran",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Udayasankaris anIndian filmdirector known for his works inTeluguandTamilcinema. He made his directorial debut withPathavi PramanamstarringVijayakanthandVineetha.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Director_Udayasankar",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Krishna",
+    "director": "Krishna,Babu Mohan,Kota Srinivasa Rao",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Krishna(/ˈkrɪʃnə/;Sanskrit: कृष्ण,IAST:KṛṣṇaSanskrit:[ˈkr̩ʂɳɐ]ⓘ)  also known asGovinda,Madhava,Gopalaandother names and titlesis a majordeityinHinduism. He is worshipped as the eighthavatarofVishnuand also as theSupreme Godin his own right.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Krishna_(Telugu_actor)",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Ninnu Choodalani",
+    "director": "V. R. Prathap",
+    "producer": "Ramoji Rao",
+    "music_director": "S. A. Rajkumar",
+    "lyricist": "",
+    "cast": "N. T. Rama Rao Jr.Raveena RajputK. ViswanathKaikala Satyanarayana",
+    "release_year": 2001,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Ninnu Choodalani(transl.Want to see you) is a 2001 IndianTelugu-languageromantic dramafilm directed by V. Prathap, starringN.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Ninnu_Choodalani",
+      "director": "",
+      "music_director": "https://en.wikipedia.org/wiki/S._A._Rajkumar",
+      "lead_actor": "https://en.wikipedia.org/wiki/N._T._Rama_Rao_Jr."
+    }
+  },
+  {
+    "movie_name": "Chinna",
+    "director": "Dasari Narayana Rao",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "Dasari Arun Kumar,Shilpa Shinde, Dasari Narayana Rao",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Chinna_(2001_film)",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "E. V. V. Satyanarayana",
+    "director": "Srikanth,Laya,Raasi,Vadde Naveen",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Eedara Veera Venkata Satyanarayana(born 10 June 1956 – 21 January 2011) was an Indian film director, screenwriter and producer.He directed a total of 51 films inTelugu filmsand introduced many actors toTelugu cinema. He was well known for makingcomedyandmelodramafilms.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/E._V._V._Satyanarayana",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Bava Nachadu",
+    "director": "K. S. Ravikumar",
+    "producer": "M. Arjuna Raju",
+    "music_director": "M. M. Keeravani",
+    "lyricist": "",
+    "cast": "Nagarjuna AkkineniSimranReema Sen",
+    "release_year": 2001,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Bava Nachadu(transl.Brother-in-law I love you) is a 2001 IndianTelugu-language romantic film directed byK. It starsNagarjuna Akkineni,SimranandReema Sen, with music scored byM.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Bava_Nachadu",
+      "director": "https://en.wikipedia.org/wiki/K._S._Ravikumar",
+      "music_director": "https://en.wikipedia.org/wiki/M._M._Keeravani",
+      "lead_actor": "https://en.wikipedia.org/wiki/Nagarjuna_(actor)"
+    }
+  },
+  {
+    "movie_name": "6 Teens",
+    "director": "G. Nageswara Reddy",
+    "producer": "J. Srinivasa Reddy",
+    "music_director": "Ghantadi Krishna",
+    "lyricist": "",
+    "cast": "RohitRuthikaSantosh PavanAbhijitAmit",
+    "release_year": 2001,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "6 Teensis a 2001 IndianTelugu-languageteenfilm directed byG.Nageswara Reddymaking his directorial debut and produced by J.Srinivasa Reddy and distributed byUsha Kiran Movies. The film stars newcomersRohit,Ruthika,Rakhi Sawant, Santosh Pavan, Abhijit and Amit.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/6_Teens",
+      "director": "https://en.wikipedia.org/wiki/G._Nageswara_Reddy",
+      "music_director": "",
+      "lead_actor": "https://en.wikipedia.org/wiki/Rohit_(Telugu_actor)"
+    }
+  },
+  {
+    "movie_name": "Bhalevadivi Basu",
+    "director": "P. A. Arun Prasad",
+    "producer": "Sivalenka Krishna Prasad",
+    "music_director": "Mani Sharma",
+    "lyricist": "",
+    "cast": "Nandamuri BalakrishnaAnjala ZhaveriShilpa Shetty",
+    "release_year": 2001,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Bhalevadivi Basuis a 2001 IndianTelugu-languageaction comedy filmdirected byP. Arun Prasad.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Bhalevadivi_Basu",
+      "director": "https://en.wikipedia.org/wiki/P._A._Arun_Prasad",
+      "music_director": "https://en.wikipedia.org/wiki/Mani_Sharma",
+      "lead_actor": "https://en.wikipedia.org/wiki/Nandamuri_Balakrishna"
+    }
+  },
+  {
+    "movie_name": "Kalisi Naduddam",
+    "director": "Kodi Ramakrishna",
+    "producer": "Burugapally Sivarama Krishna",
+    "music_director": "S. A. Rajkumar",
+    "lyricist": "",
+    "cast": "SrikanthSoundarya",
+    "release_year": 2001,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Kalisi Naduddam(transl.Let's walk together)[a]is a 2001 Indian Telugu-languageromantic dramafilm directed byKodi Ramakrishna. The film starsSrikanthandSoundarya.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Kalisi_Naduddam",
+      "director": "https://en.wikipedia.org/wiki/Kodi_Ramakrishna",
+      "music_director": "https://en.wikipedia.org/wiki/S._A._Rajkumar",
+      "lead_actor": "https://en.wikipedia.org/wiki/Srikanth_(Telugu_actor)"
+    }
+  },
+  {
+    "movie_name": "Atu America Itu India",
+    "director": "Gummaluri Sastry",
+    "producer": "Amit LimayeChilumula Shanthi Kumar",
+    "music_director": "Madhavapeddi Suresh",
+    "lyricist": "",
+    "cast": "SunnyVannessaSanthi KumarChristinaVijay NainanPranathi",
+    "release_year": 2001,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Atu America Itu India(transl.That is America, this is India) is a 2001 IndianTelugu-languagedrama filmdirected by Gummaluri Sastry and starringSunny, Vannessa, Santhi Kumar, Christina, Vijay Naynala and Pranathi. The film won theNandi Award for Third Best Feature Film.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Atu_America_Itu_India",
+      "director": "",
+      "music_director": "https://en.wikipedia.org/wiki/Madhavapeddi_Suresh",
+      "lead_actor": "https://en.wikipedia.org/wiki/Akshay_Kapoor"
+    }
+  },
+  {
+    "movie_name": "Ramma Chilakamma",
+    "director": "Tammareddy Bharadwaja",
+    "producer": "KC Sekhar Babu",
+    "music_director": "R. P. Patnaik",
+    "lyricist": "",
+    "cast": "SumanthLaya",
+    "release_year": 2001,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Ramma Chilakamma(transl.Come, parrot) is a 2001 IndianTelugu-language romantic drama film directed byTammareddy Bharadwajaand starringSumanthandLaya. The title of the film is based on a song fromChoodalani Vundi(1998).The film is a remake of the Tamil filmEnnamma Kannu(2000).After being delayed, the film released on 13 July 2001and was a box-office failure.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Ramma_Chilakamma",
+      "director": "https://en.wikipedia.org/wiki/Tammareddy_Bharadwaja",
+      "music_director": "https://en.wikipedia.org/wiki/R._P._Patnaik",
+      "lead_actor": "https://en.wikipedia.org/wiki/Sumanth"
+    }
+  },
+  {
+    "movie_name": "Naa Manasistha Raa",
+    "director": "R. R. Shinde",
+    "producer": "M. Sudhakar",
+    "music_director": "S. A. Rajkumar",
+    "lyricist": "",
+    "cast": "SrikanthSoundaryaRicha",
+    "release_year": 2001,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Naa Manasistha Raa(transl.Come, I will give you my heart) is a 2001 IndianTelugu-language romantic thriller film directed by R. It starsSrikanth,Soundarya, andRicha.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Naa_Manasistha_Raa",
+      "director": "",
+      "music_director": "https://en.wikipedia.org/wiki/S._A._Rajkumar",
+      "lead_actor": "https://en.wikipedia.org/wiki/Srikanth_(Telugu_actor)"
+    }
+  },
+  {
+    "movie_name": "Akasa Veedhilo",
+    "director": "Singeetam Srinivasa Rao",
+    "producer": "Ramoji Rao",
+    "music_director": "M. M. Keeravani",
+    "lyricist": "",
+    "cast": "Nagarjuna AkkineniRajendra PrasadRaveena TandonKasthuri",
+    "release_year": 2001,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Akasa Veedhilo(transl.In the streets of the sky) is a 2001 IndianTelugu-languagedrama filmwritten and directed bySingeetam Srinivasa Rao.Produced byRamoji Rao, underUsha Kiran Moviesbanner. The film starsNagarjuna Akkineni,Rajendra Prasad,Raveena Tandon,Kasthuri, with music composed byM.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Akasa_Veedhilo",
+      "director": "https://en.wikipedia.org/wiki/Singeetam_Srinivasa_Rao",
+      "music_director": "https://en.wikipedia.org/wiki/M._M._Keeravani",
+      "lead_actor": "https://en.wikipedia.org/wiki/Nagarjuna_(actor)"
+    }
+  },
+  {
+    "movie_name": "Chandra Mahesh",
+    "director": "Naveen,Raasi,Kanchi Kaul",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Chandra Maheshis an Indian film director who works inTelugu cinema. Chandra Mahesh worked as an assistant director forSuper Police(1993),Yamaleela(1994),Dharma Chakram(1996),Nayudugari Kutumbam(1996),Preminchukundam Raa(1997) andSivayya(1998).He made his debut withPreyasi Raave(1999).",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Chandra_Mahesh",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Chandu",
+    "director": "Veeru K",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "Pavan Kumar,Archana,Preethi",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Chandu_(2001_film)",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Itlu Sravani Subramanyam",
+    "director": "Puri Jagannadh",
+    "producer": "C. Seshu ReddyK. Venugopal Reddy",
+    "music_director": "Chakri",
+    "lyricist": "",
+    "cast": "Ravi TejaTanu RoySamreen Zaidi",
+    "release_year": 2001,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Itlu Sravani Subramanyam(transl.Regards, Sravani and Subramanyam) is a 2001 IndianTelugu-languageromantic dramafilm written and directed byPuri Jagannadh. This film starsRavi Teja,Tanu Royand Sheen (the latter two make their debut).",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Itlu_Sravani_Subramanyam",
+      "director": "https://en.wikipedia.org/wiki/Puri_Jagannadh",
+      "music_director": "https://en.wikipedia.org/wiki/Chakri_(music_director)",
+      "lead_actor": "https://en.wikipedia.org/wiki/Ravi_Teja"
+    }
+  },
+  {
+    "movie_name": "Adhipathi",
+    "director": "Ravi Raja Pinisetty",
+    "producer": "Mohan Babu",
+    "music_director": "Koti",
+    "lyricist": "",
+    "cast": "Mohan BabuNagarjunaSoundaryaPreeti Jhangiani",
+    "release_year": 2001,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Adhipathi(transl.Ruler) is a 2001 IndianTelugu-language action drama film directed byRavi Raja Pinisettyand produced byMohan Babuunder hisSree Lakshmi Prasanna Picturesbanner. It stars Mohan Babu,Nagarjuna,Preeti JhangianiandSoundarya, with music composed byKoti.The film is a remake of theMalayalamfilmNarasimham(2000).",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Adhipathi",
+      "director": "https://en.wikipedia.org/wiki/Ravi_Raja_Pinisetty",
+      "music_director": "https://en.wikipedia.org/wiki/Koti_(composer)",
+      "lead_actor": "https://en.wikipedia.org/wiki/Mohan_Babu"
+    }
+  },
+  {
+    "movie_name": "G. Nageswara Reddy",
+    "director": "Jayaram,Rimmi Sen",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Nageswara Reddy(Telugu:జి.నాగేశ్వర రెడ్ది) is anIndian filmdirector, known for his works inTelugu cinema. He worked as an assistant director toS.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/G._Nageswara_Reddy",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Chiranjeevulu",
+    "director": "Radha Krishna",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "Ravi Teja,Sanghavi,Sivaji",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Chiranjeevulu(lit.'Immortals') may refer to:",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Chiranjeevulu_(2001_film)",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Sriram Balaji",
+    "director": "Tarun,Richa Pallod",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Sriram Balaji Narayanaswamy(born 18 March 1990) is an Indian professionaltennisplayer who specializes in doubles. He has a career highATPdoubles ranking of world No.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Sriram_Balaji",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Student No.1",
+    "director": "S. S. RajamouliK. Raghavendra Rao(supervision)",
+    "producer": "K. Raghavendra RaoC. Aswani Dutt(presenter)",
+    "music_director": "M. M. Keeravani",
+    "lyricist": "",
+    "cast": "N. T. Rama Rao Jr.GajalaRajeev Kanakala",
+    "release_year": 2001,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Student No: 1is a 2001 IndianTelugu-languagecoming-of-ageromantic dramafilm directed byS. Rajamouli, marking hisfeature filmdirectorial debut.Produced and written byK.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Student_No.1",
+      "director": "https://en.wikipedia.org/wiki/S._S._Rajamouli",
+      "music_director": "https://en.wikipedia.org/wiki/M._M._Keeravani",
+      "lead_actor": "https://en.wikipedia.org/wiki/N._T._Rama_Rao_Jr."
+    }
+  },
+  {
+    "movie_name": "Thank You Subba Rao",
+    "director": "E. V. V. Satyanarayana",
+    "producer": "Jeetu",
+    "music_director": "Vandemataram Srinivas",
+    "lyricist": "",
+    "cast": "SrihariPrakash RajAbhirami",
+    "release_year": 2001,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Thank You Subba Raois a 2001 IndianTelugu-language film directed byE. Satyanarayana.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Thank_You_Subba_Rao",
+      "director": "https://en.wikipedia.org/wiki/E._V._V._Satyanarayana",
+      "music_director": "https://en.wikipedia.org/wiki/Vandemataram_Srinivas",
+      "lead_actor": "https://en.wikipedia.org/wiki/Srihari"
+    }
+  },
+  {
+    "movie_name": "P. A. Arun Prasad",
+    "director": "Srikanth,Anjala Zaveri",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Alaparthi Sivanagaprasad Chowdary, known professionally asP. Arun Prasad, is an Indian film director, screenwriter and producer known for his works inTelugu,Kannada, andTamil cinema.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/P._A._Arun_Prasad",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Snehamante Idera",
+    "director": "Balasekaran",
+    "producer": "R. B. Choudary",
+    "music_director": "Shiva Shankar",
+    "lyricist": "",
+    "cast": "Nagarjuna AkkineniSumanthSudhakarBhumika ChawlaPrathyusha",
+    "release_year": 2001,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Snehamante Idera(transl.This is what friendship is) is a 2001 IndianTelugu-languagebuddycomedy dramafilm produced byR. Choudaryunder theSuper Good Filmsbanner and directed byBalasekaran.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Snehamante_Idera",
+      "director": "https://en.wikipedia.org/wiki/Balasekaran",
+      "music_director": "",
+      "lead_actor": "https://en.wikipedia.org/wiki/Nagarjuna_(actor)"
+    }
+  },
+  {
+    "movie_name": "Veedekkadi Mogudandi?",
+    "director": "E. V. V. Satyanarayana",
+    "producer": "Yalamanchali Sai Babu",
+    "music_director": "Koti",
+    "lyricist": "",
+    "cast": "VenuSruthi Raj",
+    "release_year": 2001,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Veedekkadi Mogudandi...!(transl.What kind of a husband is he!) is a 2001 IndianTelugu-languagecomedy dramafilm directed byE. Satyanarayana.The film starsVenuandSruthi Raj.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Veedekkadi_Mogudandi%3F",
+      "director": "https://en.wikipedia.org/wiki/E._V._V._Satyanarayana",
+      "music_director": "https://en.wikipedia.org/wiki/Koti_(composer)",
+      "lead_actor": "https://en.wikipedia.org/wiki/Venu_Thottempudi"
+    }
+  },
+  {
+    "movie_name": "Jabili",
+    "director": "S. V. Krishna Reddy",
+    "producer": "M. Arjuna Raju",
+    "music_director": "S. V. Krishna Reddy",
+    "lyricist": "",
+    "cast": "Dilip ThadeshwarRekha",
+    "release_year": 2001,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Jabili(transl.Moon) is a 2001 Indian Telugu-language romantic drama film directed byS. Krishna Reddy.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Jabili",
+      "director": "https://en.wikipedia.org/wiki/S._V._Krishna_Reddy",
+      "music_director": "",
+      "lead_actor": "https://en.wikipedia.org/wiki/Rekha_Vedavyas"
+    }
+  },
+  {
+    "movie_name": "Paravasam",
+    "director": "K.Balachander",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "R. Madhavan,Simran Bagga,Sneha,Lawrence Raghavendra",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Paarthale_Paravasam",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Athanu",
+    "director": "Satyam Babu",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "Sai Kumar,Rachana, Ravi Varma",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "This is a list of films produced by theTelugu language film industrybased inHyderabadin the year2001. Thehighest-grossing Tollywood filmsreleased in 2001, by worldwidebox officegross revenue, are as follows:",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Athanu",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Srikanth",
+    "director": "R. Venkateswar, Gayathri Priya,Murali Mohan,M. S. Narayana",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "SrikanthorSreekanthis a common Indianfirst name.Śrīkaṇṭhain Hindu scriptures is primarily an epithet ofVishnu.Sreerefers to the Hindu goddess,MahaLakshmiandkanthin Sanskrit means husband or consort. Thus, Sreekanth or Srikanth refers to Vishnu, the consort of goddess Lakshmi.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Sri_Venkateswara_University",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Hanuman Junction",
+    "director": "Mohan Raja",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "Jagapati Babu,Arjun",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Hanuman Junctionis a town which lies between the borders ofKrishnaandEluru DistrictofAndhra Pradeshstate inIndia. Hanuman Junction gets its name because it is located in theX-JunctionofNH-16& AH-45.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Hanuman_Junction_(film)",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Darling Darling",
+    "director": "V. Samudra",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "Srikanth,Shaheen Khan,Sai Kiran",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Darling Darlingmay refer to:",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Darling_Darling_(2001_film)",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Vikram Kumar",
+    "director": "Charan,Shriya Saran",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Kumaris an Indian film director and screenwriter who works inTeluguandTamil cinema.He is known for directingYavarum Nalam(2009;13Bin Hindi),Ishq(2011),Manam(2014),24(2016),Hello(2017) andNani's Gang Leader(2019). Kumar graduated fromMadras Christian Collegein Chennai.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Vikram_Kumar",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Takkari Donga",
+    "director": "Jayanth C. Paranjee",
+    "producer": "Jayanth C. Paranjee",
+    "music_director": "Mani Sharma",
+    "lyricist": "",
+    "cast": "Mahesh BabuLisa RayBipasha Basu",
+    "release_year": 2002,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Takkari Donga(transl.The sly thief) is a 2002 IndianTelugu-languageWestern filmdirected and produced byJayanth C. The film starsMahesh Babu,Lisa Ray,Bipasha Basu, andRahul Devin pivotal roles.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Takkari_Donga",
+      "director": "https://en.wikipedia.org/wiki/Jayanth_C._Paranjee",
+      "music_director": "https://en.wikipedia.org/wiki/Mani_Sharma",
+      "lead_actor": "https://en.wikipedia.org/wiki/Mahesh_Babu"
+    }
+  },
+  {
+    "movie_name": "Nuvvu Leka Nenu Lenu",
+    "director": "Y. Kasi Viswanath",
+    "producer": "Daggubati Suresh Babu",
+    "music_director": "R. P. Patnaik",
+    "lyricist": "",
+    "cast": "TarunAarthi AgarwalLayaSarath BabuChandra Mohan",
+    "release_year": 2002,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Nuvvu Leka Nenu Lenu(English:Without You, I Am Not There) is a 2002 IndianTelugu-languageromantic comedyfilm, starringTarun,Aarti Agarwal,Laya,Sarath Babu,Chandra Mohan, andRadha Kumari. This film was released on 14 January 2002 with positive reviews and became ablockbuster.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Nuvvu_Leka_Nenu_Lenu",
+      "director": "https://en.wikipedia.org/wiki/Y._Kasi_Viswanath",
+      "music_director": "https://en.wikipedia.org/wiki/R._P._Patnaik",
+      "lead_actor": "https://en.wikipedia.org/wiki/Tarun_Kumar"
+    }
+  },
+  {
+    "movie_name": "Premaku Swagatam",
+    "director": "S. V. Krishna Reddy",
+    "producer": "Taranga Subramanyam",
+    "music_director": "S. V. Krishna Reddy",
+    "lyricist": "",
+    "cast": "J. D. ChakravarthySoundaryaPrakash RajBrahmanandam",
+    "release_year": 2002,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Premaku Swagatam(lit.Welcome to love) is a 2002 IndianTelugu-languageromance film, directed byS. Krishna Reddyand starringJ.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Premaku_Swagatam",
+      "director": "https://en.wikipedia.org/wiki/S._V._Krishna_Reddy",
+      "music_director": "",
+      "lead_actor": "https://en.wikipedia.org/wiki/J._D._Chakravarthy"
+    }
+  },
+  {
+    "movie_name": "Priya Nestama",
+    "director": "R. Ganapathi",
+    "producer": "Ramoji Rao",
+    "music_director": "Songs:BharaniDevi Sri Prasad(1 song)Score:Vidyasagar",
+    "lyricist": "",
+    "cast": "Venu ThottempudiShamaMalavika",
+    "release_year": 2002,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Priya Nestama(transl.Lovely Friend) is a 2002 Indian Telugu-language romantic drama film directed by R. Ganapathi starringVenu Thottempudi, Shama Sikander andMalavika.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Priya_Nestama",
+      "director": "",
+      "music_director": "https://en.wikipedia.org/wiki/Bharani_(composer)",
+      "lead_actor": "https://en.wikipedia.org/wiki/Venu_Thottempudi"
+    }
+  },
+  {
+    "movie_name": "Kalusukovalani",
+    "director": "R. Raghuraj",
+    "producer": "RajuPraveenGiri",
+    "music_director": "Devi Sri Prasad",
+    "lyricist": "",
+    "cast": "Uday KiranGajalaPrathyushaKaikala Satyanarayana",
+    "release_year": 2002,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Kalusukovalani(transl.In order to meet) is a 2002 IndianTelugu-languageromantic comedyfilm directed byR. Raghurajand written byVakkantham Vamsi.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Kalusukovalani",
+      "director": "https://en.wikipedia.org/wiki/R._Raghuraj",
+      "music_director": "https://en.wikipedia.org/wiki/Devi_Sri_Prasad",
+      "lead_actor": "https://en.wikipedia.org/wiki/Uday_Kiran"
+    }
+  },
+  {
+    "movie_name": "Dasari Narayana Rao",
+    "director": "Mohan Babu,Soundarya,Udaya Bhanu",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Dasari Narayana Rao(4 May 1942– 30 May 2017) was an Indian film director, screenwriter, actor, producer, lyricist, and politician, primarily known for his work inTelugu cinema. Over his four decade career, he directed more than 150 feature films, earning aLimca World Recordfor directing the most films in the world.He was known by the epithet \"Darsaka Ratna\" (transl.\"Jewel among directors\") and was recognized for addressing social issues such as gender discrimination, casteism, corruption and injustice through his films.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Dasari_Narayana_Rao",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Chandravamsam",
+    "director": "V. Umakant",
+    "producer": "J. K. Bharavi",
+    "music_director": "J. K. Bharavi",
+    "lyricist": "",
+    "cast": "KrishnaSumanNareshSivajiRohitJayapradaRadhika VarmaRupaSrideviEepshithaSaipriya",
+    "release_year": 2002,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Chandravamsam(transl.Lunar dynasty) is a 2002 IndianTelugu-languagefamilydrama filmdirected by V. The film features anensemble caststarringKrishna,Suman,Naresh,Sivaji,Rohit,Jayaprada, Radhika Varma, Rupa, Sridevi, Eepshitha and Saipriya.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Chandravamsam",
+      "director": "",
+      "music_director": "",
+      "lead_actor": "https://en.wikipedia.org/wiki/Krishna_(Telugu_actor)"
+    }
+  },
+  {
+    "movie_name": "Seshu",
+    "director": "Jeevitha Rajasekhar",
+    "producer": "Baby Sivani",
+    "music_director": "Yuvan Shankar RajaIlaiyaraaja(unc.)",
+    "lyricist": "",
+    "cast": "RajasekharKaveri",
+    "release_year": 2002,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Seshuis a 2002 IndianTelugu-languageromantic drama filmstarringRajasekharin thetitle rolealong withKaveri, directed by Rajasekar's wifeJeevitha Rajasekharin her directorial debut. It is a remake of the 1999 hitTamil filmSethu, directed byBala.The film was released on 28 February 2002.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Seshu",
+      "director": "https://en.wikipedia.org/wiki/Jeevitha",
+      "music_director": "https://en.wikipedia.org/wiki/Yuvan_Shankar_Raja",
+      "lead_actor": "https://en.wikipedia.org/wiki/Rajasekhar_(actor)"
+    }
+  },
+  {
+    "movie_name": "Parasuram",
+    "director": "Mohan Gandhi",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "Srihari,Sanghavi",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Parashurama(Sanskrit:परशुराम,romanized:Paraśurāma,lit.'Rama with an axe'), also referred to asRama Jamadagnya,Bhargava Rama, andVirarama,is the sixth avatar among theDashavataraof the preserver godVishnuinHinduism.He is described as one of theChiranjivi(Immortals), who will appear at the end of theKali Yugato be the guru of Vishnu's tenth and last incarnation,Kalki. Born toJamadagniandRenuka, Parashuram was foretold to appear at a time when overwhelming evil prevailed on the earth.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Parasuram_(2002_film)",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Neetho Cheppalani",
+    "director": "B. Satyanaidu",
+    "producer": "G. Peddi ReddyK. Girija KumariM. Sudhakar Reddy (presenter)",
+    "music_director": "Koti",
+    "lyricist": "",
+    "cast": "AkashAnupriya",
+    "release_year": 2002,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Neetho Cheppalani(transl.To talk with you) is a 2002 Indian Telugu-languageromanticdrama filmdirected by B. Satyanaidu and starringAkashand newcomer Anupriya.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Neetho_Cheppalani",
+      "director": "",
+      "music_director": "https://en.wikipedia.org/wiki/Koti_(composer)",
+      "lead_actor": "https://en.wikipedia.org/wiki/Jai_Akash"
+    }
+  },
+  {
+    "movie_name": "Aadi",
+    "director": "V. V. Vinayak",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "Jr. NTR,Keerthi Chawla",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "AadiorAadhiorAADImay refer to:",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Aadi_(2002_film)",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Vasu",
+    "director": "A. Karunakaran",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "Venkatesh,Bhoomika Chawla",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "TheVasus(Sanskrit:वसु,romanized:Vasu) are a group of deities inHinduismassociated with fire and light.They are described as the attendant deities ofIndra,and laterVishnu.Generally numbering eight and classified as theAshtavasu,they are described in theRamayanaas the children ofKashyapaandAditi, and in theMahabharataas the sons ofManuorDharmaand a daughter ofDakshanamed Vasu.They are eight among thethirty-three godsfeatured in theVedas. TheSanskrittermVasu(s) is translated as the \"bright ones\".",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Vasu_(film)",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Santosham",
+    "director": "Dasaradh",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "Nagarjuna,Gracy Singh,Prabhu Deva,Shriya Saran",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "SantoshamorSanthosham(lit.'happiness'or'satisfaction'in Sanskrit) may refer to:",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Santosham_(2002_film)",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Allari",
+    "director": "Ravi Babu",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "Naresh,Anuradha Mehta",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Allari(Telugu:అల్లరి) may refer to:",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Allari_(film)",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Tappu Chesi Pappu Koodu",
+    "director": "A. Kodandarami Reddy",
+    "producer": "Mohan Babu",
+    "music_director": "M. M. Keeravani",
+    "lyricist": "",
+    "cast": "Mohan BabuSrikanthGracy SinghSujathaRadhika Chaudhari",
+    "release_year": 2002,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Tappu Chesi Pappu Koodu(transl.Earning by foul methods)[a]is a 2002 IndianTelugu-languagecomedy filmwritten and directed byA. Kodandarami Reddyand produced byMohan BabuunderSree Lakshmi Prasanna Pictures.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Tappu_Chesi_Pappu_Koodu",
+      "director": "https://en.wikipedia.org/wiki/A._Kodandarami_Reddy",
+      "music_director": "https://en.wikipedia.org/wiki/M._M._Keeravani",
+      "lead_actor": "https://en.wikipedia.org/wiki/Srikanth_(Telugu_actor)"
+    }
+  },
+  {
+    "movie_name": "Hai",
+    "director": "E. V. V. Satyanarayana",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "Aryan Rajesh,Nikita Thukral",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "HAIorHaimay refer to:",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Hai_(film)",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Vooru Manadiraa",
+    "director": "R. Narayana Murthy",
+    "producer": "R. Narayana Murthy",
+    "music_director": "Koti",
+    "lyricist": "",
+    "cast": "R. Narayana MurthySiddappa NaiduTelangana Sakunthala",
+    "release_year": 2002,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Vooru Manadiraa(transl.The village is ours) is a 2002 Indian Telugu-language revolutionary film directed byR. Narayana Murthystarring himself, Siddappa Naidu andTelangana Sakunthala.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Vooru_Manadiraa",
+      "director": "https://en.wikipedia.org/wiki/R._Narayana_Murthy",
+      "music_director": "https://en.wikipedia.org/wiki/Koti_(composer)",
+      "lead_actor": "https://en.wikipedia.org/wiki/R._Narayana_Murthy"
+    }
+  },
+  {
+    "movie_name": "Adrustam",
+    "director": "Sekhar Suri",
+    "producer": "Mansoor AhmedParas JainVakada Anjan KumarR. B. Choudary(Presenter)",
+    "music_director": "Dhina",
+    "lyricist": "",
+    "cast": "TarunReema SenGajala",
+    "release_year": 2002,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Adrustam(transl.Luck) is a 2002 IndianTelugu-language film written and directed by debutantSekhar Suri. The film starsTarun,Gajala, andReema Senwith supporting roles played byShiju,Sivaji,Prakash Raj,Asha Saini, andJeeva.Adrustamwas released to negative reviews and was abox office disaster.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Adrustam_(2002_film)",
+      "director": "https://en.wikipedia.org/wiki/Sekhar_Suri",
+      "music_director": "https://en.wikipedia.org/wiki/Dhina",
+      "lead_actor": "https://en.wikipedia.org/wiki/Tarun_Kumar"
+    }
+  },
+  {
+    "movie_name": "Jayam",
+    "director": "Teja",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "Nitin,Sadha,Tottempudi Gopichand",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Jayammay refer to the following in Indian cinema:",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Jayam_(2002_film)",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Sreeram",
+    "director": "V. N. Aditya",
+    "producer": "Burugapally Siva Rama Krishna",
+    "music_director": "R. P. Patnaik",
+    "lyricist": "",
+    "cast": "Uday KiranAnita HassanandaniAshish Vidyarthi",
+    "release_year": 2002,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Sreeram[a]is a 2002 IndianTelugu-languageactionmasala filmdirected byV. Adityaand produced by Burugapally Siva Rama Krishna.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Sreeram",
+      "director": "https://en.wikipedia.org/wiki/V._N._Aditya",
+      "music_director": "https://en.wikipedia.org/wiki/R._P._Patnaik",
+      "lead_actor": "https://en.wikipedia.org/wiki/Uday_Kiran"
+    }
+  },
+  {
+    "movie_name": "Neetho",
+    "director": "John Mahendran",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "Suryaprakash,Mahek Chahal,",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Neetho_(2002_film)",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Allari Ramudu",
+    "director": "B. Gopal",
+    "producer": "Chanti Addala",
+    "music_director": "R. P. Patnaik",
+    "lyricist": "",
+    "cast": "N. T. Rama Rao Jr.NagmaAarthi AgarwalGajala",
+    "release_year": 2002,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Allari Ramudu(English: Naughty Ramu) is a 2002 IndianTelugu-languageaction comedyfilm directed byB. Rama Rao Jr.,Nagma,Aarthi AgarwalandGajala.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Allari_Ramudu",
+      "director": "https://en.wikipedia.org/wiki/B._Gopal",
+      "music_director": "https://en.wikipedia.org/wiki/R._P._Patnaik",
+      "lead_actor": "https://en.wikipedia.org/wiki/N._T._Rama_Rao_Jr."
+    }
+  },
+  {
+    "movie_name": "Indra",
+    "director": "B. Gopal",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "Chiranjeevi,Sonali Bendre,Aarti Agarwal",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Indra(/ˈɪndrə/;Sanskrit:इन्द्र,IPA:[in̪d̪rɐ]) is theVedic godof weather, considered the king of thedevasand the realm ofSvargainHinduism. He is associated with the sky, lightning, weather, thunder, storms, rains, river flows, and war.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Indra_(2002_film)",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Idiot",
+    "director": "Puri Jagannadh",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "Ravi Teja,Rakshita",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Anidiot, in modern use, is astupidor foolish person.Idiotwas formerly a technical term in legal andpsychiatriccontexts for some kinds of profoundintellectual disabilitywhere the mental age is two years or less, and the person cannot guard themself against common physical dangers. The term was gradually replaced by \"profound mental retardation\", which has since beenreplacedby other terms.Along with terms likemoron,imbecile,retardandcretin, its use to describe people with mental disabilities is considered archaic and offensive.Moral idiocyis the inability to distinguish between right and wrong.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Idiot_(2002_film)",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Srinu Vaitla",
+    "director": "Aryan Rajesh,Namitha,Rohit,Sunil",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Srinu Vaitla(born 24 September 1972) is an Indian film director and screenwriter known for his work inTelugu cinema, particularly in theaction comedygenre. He has received several accolades, including fiveNandi Awards—three forBest Screenplay Writer—and aFilmfare Award SouthforBest Director – Telugu.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Srinu_Vaitla",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Holi",
+    "director": "Vara Prasad",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "Uday Kiran,Richa Pallod,Sunil",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Holi(IPA:['hoːli:,hoːɭiː]) is a majorHindufestivalof colours, love and spring.It celebrates the love between the deitiesRadhaandKrishna.Additionally, the day signifies the triumph of good over evil,as it commemorates the victory ofVishnuasNarasimhaoverHiranyakashipu.Holi originated inancient Indian subcontinentand is predominantly celebrated in theIndian subcontinent, but has also spread to other regions ofAsiaand parts of theWestern world. Holi also celebrates the arrival ofspringinIndiaandNepal, the end of winter, and the blossoming of love.It is also an invocation for a good springharvestseason.It lasts for a night and a day, starting on the evening of thePurnima(full moon day) falling on theHindu calendarmonth ofPhalguna, which falls around the middle of March in theGregorian calendar.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Holi_(2002_film)",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "P. Vasu",
+    "director": "Srihari,Vijayalakshmi,Meghana Naidu,Lakshmi",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Vasudevan Peethambaram(born 15 September 1954), known professionally asP. Vasu, is an Indian film director, screenwriter and actor who works predominantly inTamilandKannadafilms, apart from a fewTelugu,Hindi, andMalayalamlanguage films.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/P._Vasu",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Okato Number Kurraadu",
+    "director": "A. Kodandarami Reddy",
+    "producer": "K. Raghavendra RaoC. Aswani Dutt",
+    "music_director": "M. M. Keeravani",
+    "lyricist": "",
+    "cast": "Taraka RatnaRekha Vedavyas",
+    "release_year": 2002,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Okato Number Kurraadu(transl.Number one boy) is a 2002 Indian Telugu-language romantic drama film directed byA. Kodandarami Reddyand starring newcomerTaraka RatnaandRekha.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Okato_Number_Kurraadu",
+      "director": "https://en.wikipedia.org/wiki/A._Kodandarami_Reddy",
+      "music_director": "https://en.wikipedia.org/wiki/M._M._Keeravani",
+      "lead_actor": "https://en.wikipedia.org/wiki/Taraka_Ratna"
+    }
+  },
+  {
+    "movie_name": "Chennakeshava Reddy",
+    "director": "V. V. Vinayak",
+    "producer": "Bellamkonda Suresh",
+    "music_director": "Mani Sharma",
+    "lyricist": "",
+    "cast": "Nandamuri BalakrishnaTabuShriya Saran",
+    "release_year": 2002,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Chennakesava Reddyis a 2002 IndianTelugu-languagerevenge action drama film, produced byBellamkonda Sureshunder the Sri Sai Ganesh Productions banner and directed byV. It starsNandamuri Balakrishna,Tabu,Shriya Saranand music composed byMani Sharma.The film was dubbed intoTamilasAadikesavanin 2009.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Chennakeshava_Reddy",
+      "director": "https://en.wikipedia.org/wiki/V._V._Vinayak",
+      "music_director": "https://en.wikipedia.org/wiki/Mani_Sharma",
+      "lead_actor": "https://en.wikipedia.org/wiki/Nandamuri_Balakrishna"
+    }
+  },
+  {
+    "movie_name": "Nuvve Nuvve",
+    "director": "Trivikram Srinivas",
+    "producer": "Sravanthi Ravi Kishore",
+    "music_director": "Koti",
+    "lyricist": "",
+    "cast": "TarunShriya SaranPrakash Raj",
+    "release_year": 2002,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Nuvve...(transl.You.. You...) is a 2002 IndianTelugu-languageromance filmwritten and directed byTrivikram Srinivasin his directorial debut.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Nuvve_Nuvve",
+      "director": "https://en.wikipedia.org/wiki/Trivikram_Srinivas",
+      "music_director": "https://en.wikipedia.org/wiki/Koti_(composer)",
+      "lead_actor": "https://en.wikipedia.org/wiki/Tarun_Kumar"
+    }
+  },
+  {
+    "movie_name": "Gemeni",
+    "director": "Saran",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "Venkatesh,Namitha,Mumtaj",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Geminimost often refers to: Geminimay also refer to:",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Gemeni_(film)",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Dhanalakshmi, I Love You",
+    "director": "Siva Nageswara Rao",
+    "producer": "B Satyanarayana",
+    "music_director": "Chakri",
+    "lyricist": "",
+    "cast": "Allari NareshAditya OmNareshAnkitha",
+    "release_year": 2002,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Dhanalakshmi I Love Youis a 2002 IndianTelugu-languagecomedy filmdirected bySiva Nageswara Raoand starringAllari Naresh,Aditya Om,Naresh, andAnkitha. The film is a remake of the 2000 Hindi filmHera PheribyPriyadarshanwhich itself was based onSiddique–Lal's 1989 Malayalam filmRamji Rao Speaking.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Dhanalakshmi,_I_Love_You",
+      "director": "https://en.wikipedia.org/wiki/Siva_Nageswara_Rao",
+      "music_director": "https://en.wikipedia.org/wiki/Chakri_(composer)",
+      "lead_actor": "https://en.wikipedia.org/wiki/Allari_Naresh"
+    }
+  },
+  {
+    "movie_name": "Bobby",
+    "director": "Sobhan",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "Mahesh Babu,Aarti Agarwal",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "BobbyorBobbiemay refer to:",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Bobby_(2002_film)",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Eeswar",
+    "director": "Jayanth C. Paranjee",
+    "producer": "Kolla Ashok Kumar",
+    "music_director": "R. P. Patnaik",
+    "lyricist": "",
+    "cast": "PrabhasSridevi Vijaykumar",
+    "release_year": 2002,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Eeswaris a 2002 IndianTelugu-languageaction dramafilm directed byJayanth C. Paranjee, starring debutantPrabhasandSridevi Vijaykumar.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Eeswar_(2002_film)",
+      "director": "https://en.wikipedia.org/wiki/Jayanth_C._Paranjee",
+      "music_director": "https://en.wikipedia.org/wiki/R._P._Patnaik",
+      "lead_actor": "https://en.wikipedia.org/wiki/Prabhas"
+    }
+  },
+  {
+    "movie_name": "Khadgam",
+    "director": "Krishna Vamsi",
+    "producer": "Sunkara Madhu Murali",
+    "music_director": "Devi Sri Prasad",
+    "lyricist": "",
+    "cast": "SrikanthRavi TejaPrakash RajSonali BendreSangeethaKim Sharma",
+    "release_year": 2002,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Khadgam(transl.Sword)  is a 2002 IndianTelugu-languageaction drama filmdirected byKrishna Vamsiand produced by Sunkara Madhu Murali under Karthikeya Movies. It featuresSrikanth,Ravi Teja,Prakash Raj,Sonali Bendre,Sangeetha KrishandKim Sharmain the prominent roles with music composed byDevi Sri Prasad.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Khadgam",
+      "director": "https://en.wikipedia.org/wiki/Krishna_Vamsi",
+      "music_director": "https://en.wikipedia.org/wiki/Devi_Sri_Prasad",
+      "lead_actor": "https://en.wikipedia.org/wiki/Srikanth_(Telugu_actor)"
+    }
+  },
+  {
+    "movie_name": "Sandade Sandadi",
+    "director": "Muppalaneni Shiva",
+    "producer": "Aditya Ram",
+    "music_director": "Koti",
+    "lyricist": "",
+    "cast": "Jagapathi BabuRajendra PrasadSivajiUrvasiRaasiSanghavi",
+    "release_year": 2002,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Sandade Sandadi(transl.Total Pleasantness) is a 2002Telugu-languagecomedy filmdirected byMuppalaneni Shiva. It starsJagapathi Babu,Rajendra Prasad,Sivaji,Urvasi,Raasi,Sanghavi, and music composed byKoti.The film was a remake of the Kannada filmKothigalu Saar Kothigalu(2001).",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Sandade_Sandadi",
+      "director": "https://en.wikipedia.org/wiki/Muppalaneni_Shiva",
+      "music_director": "https://en.wikipedia.org/wiki/Koti_(composer)",
+      "lead_actor": "https://en.wikipedia.org/wiki/Jagapathi_Babu"
+    }
+  },
+  {
+    "movie_name": "Manmadhudu",
+    "director": "K. Vijaya Bhaskar",
+    "producer": "Nagarjuna Akkineni",
+    "music_director": "Devi Sri Prasad",
+    "lyricist": "",
+    "cast": "Nagarjuna AkkineniSonali BendreAnshu",
+    "release_year": 2002,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Manmadhudu(transl.Cupid) is a 2002 IndianTelugu-languageromantic comedyfilm directed byK. Vijaya Bhaskar, who co-wrote the script withTrivikram Srinivas.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Manmadhudu",
+      "director": "https://en.wikipedia.org/wiki/K._Vijaya_Bhaskar",
+      "music_director": "https://en.wikipedia.org/wiki/Devi_Sri_Prasad",
+      "lead_actor": "https://en.wikipedia.org/wiki/Sonali_Bendre"
+    }
+  },
+  {
+    "movie_name": "Anveshana",
+    "director": "Vamsy",
+    "producer": "Kamineni Prasad, K. Chinni (presenter)",
+    "music_director": "Ilayaraja",
+    "lyricist": "",
+    "cast": "Karthik[a]BhanupriyaKaikala SatyanarayanaSarath BabuRallapalli",
+    "release_year": 1985,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Anveshana(transl.Quest) is a 1985 IndianTelugu-languagemysterythriller filmwritten and directed byVamsy. The film starsKarthik,[a]Bhanupriya,Kaikala Satyanarayana, andSarath Babu, with music composed byIlayaraja.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Anveshana_(2002_film)",
+      "director": "https://en.wikipedia.org/wiki/Vamsy",
+      "music_director": "https://en.wikipedia.org/wiki/Ilayaraja",
+      "lead_actor": "https://en.wikipedia.org/wiki/Karthik_(actor)"
+    }
+  },
+  {
+    "movie_name": "Evare Athagadu",
+    "director": "P. Bhanu Shankar",
+    "producer": "Gemini Kiran",
+    "music_director": "M. M. Keeravani",
+    "lyricist": "",
+    "cast": "VallabhaPriyamaniJaya Seal",
+    "release_year": 2003,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Evare Athagaduis a 2003 IndianTelugu-language film directed by P. Bhanu Shankar and starring Vallabha,Priyamani, Jaya Sheel, andK.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Evare_Athagadu",
+      "director": "",
+      "music_director": "https://en.wikipedia.org/wiki/M._M._Keeravani",
+      "lead_actor": "https://en.wikipedia.org/wiki/Priyamani"
+    }
+  },
+  {
+    "movie_name": "Ee Abbai Chala Manchodu",
+    "director": "Agathiyan",
+    "producer": "B. V. S. N. Prasad",
+    "music_director": "M. M. Keeravani",
+    "lyricist": "",
+    "cast": "Ravi TejaVaniSangeetha",
+    "release_year": 2003,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Ee Abbai Chala Manchodu(transl.This boy is very good) is a 2003Telugu-languageromantic comedyfilm directed byAgastyanand produced byB. The film starsRavi Teja,Sangeethaand Vani.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Ee_Abbai_Chala_Manchodu",
+      "director": "https://en.wikipedia.org/wiki/Agathiyan",
+      "music_director": "https://en.wikipedia.org/wiki/M._M._Keeravani",
+      "lead_actor": "https://en.wikipedia.org/wiki/Ravi_Teja"
+    }
+  },
+  {
+    "movie_name": "Okkadu",
+    "director": "Gunasekhar",
+    "producer": "M. S. Raju",
+    "music_director": "Mani Sharma",
+    "lyricist": "",
+    "cast": "Mahesh BabuBhumika ChawlaPrakash Raj",
+    "release_year": 2003,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Okkadu(transl.One person) is a 2003 IndianTelugu-languageromanticsportsaction drama filmco-written and directed byGunasekharand produced byM. The film starsMahesh Babu,Bhumika ChawlaandPrakash Raj.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Okkadu",
+      "director": "https://en.wikipedia.org/wiki/Gunasekhar",
+      "music_director": "https://en.wikipedia.org/wiki/Mani_Sharma",
+      "lead_actor": "https://en.wikipedia.org/wiki/Mahesh_Babu"
+    }
+  },
+  {
+    "movie_name": "Juniors",
+    "director": "J. Pulla Rao",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "Allari Naresh,Sherin, Pawan,Prakash Raj",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "JuniororJuniorsmay refer to:",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Juniors_(film)",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Ammayilu Abbayilu",
+    "director": "Ravi Babu",
+    "producer": "P. Kiran",
+    "music_director": "Chakri",
+    "lyricist": "",
+    "cast": "MohitVijay SaiSonu SoodDebina BonnerjeeVidyaSwapna Madhuri",
+    "release_year": 2003,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Ammayilu Abbayilu(transl.Girls and boys) is a 2003 Indian Telugu-language romantic film directed byRavi BabustarringMohit,Vijay Sai,Sonu Sood,Debina, and Vidya. The film was remade in Kannada asNeenandre Ishta Kano(2013).",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Ammayilu_Abbayilu",
+      "director": "https://en.wikipedia.org/wiki/Ravi_Babu",
+      "music_director": "https://en.wikipedia.org/wiki/Chakri_(composer)",
+      "lead_actor": "https://en.wikipedia.org/wiki/Mohit_Chadda"
+    }
+  },
+  {
+    "movie_name": "Idi Maa Ashokgadi Love Story",
+    "director": "Suresh Krishna",
+    "producer": "Harish TavaniAkash Khurana",
+    "music_director": "Anand Milind",
+    "lyricist": "",
+    "cast": "Siva BalajiKanchi KaulSwetha Agarwal",
+    "release_year": 2003,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Idi Maa Ashokgadi Love Story(transl.This is our Ashok's love story) is a 2003 Telugu film directed bySuresh Krishnaand starringSiva Balaji,Kanchi Kauland Swetha Agarwal in the lead roles. The film was released to mixed reviews.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Idi_Maa_Ashokgadi_Love_Story",
+      "director": "https://en.wikipedia.org/wiki/Suresh_Krishna_(director)",
+      "music_director": "https://en.wikipedia.org/wiki/Anand_Milind",
+      "lead_actor": "https://en.wikipedia.org/wiki/Siva_Balaji"
+    }
+  },
+  {
+    "movie_name": "Kabaddi Kabaddi",
+    "director": "Venki",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "Jagapati Babu,Kalyani,Surya,Jeeva",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Kabaddi Kabaddimay refer to",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Kabaddi_Kabaddi_(2003_film)",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Raghavendra",
+    "director": "Suresh Krissna",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "Prabhas, Shweta Agarwal,Anshu,Brahmanandam,Murali Mohan",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Raghavendra Tirtha(Rāghavēndra Tīrtha), also referred asRaghavendra Swami, (c.1595 –c.1671) was aVaishnavascholar, theologian, andsaint. He was also known asSudha Parimalacharya(Sudhā Parimaḷācārya).",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Raghavendra_(film)",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "K. Raghavendra Rao",
+    "director": "Allu Arjun, Aditi Agarwal,Suman,Prakash Raj",
+    "producer": "Produced by United Producers[9]",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Kovelamudi Raghavendra Rao(born 23 May 1942) is an Indian film director, screenwriter, choreographer, and producer known primarily for his work inTelugu cinema, besides a fewHindi filmandKannada films. Over a career spanning more than four decades, he has directed over a hundred films across various genres, including romantic dramas, romantic comedies, fantasies, melodramas, action thrillers, and biographical dramas.He has received numerous accolades, including theNational Film Award, ten stateNandi Awardsand fiveFilmfare Awards South.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/K._Raghavendra_Rao",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Taarak",
+    "director": "Balasekaran",
+    "producer": "Achanta Gopinadh",
+    "music_director": "Mani Sharma",
+    "lyricist": "",
+    "cast": "Taraka RatnaSharmiliKrishna",
+    "release_year": 2003,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Taarakis a 2003 Indian Telugu-language romantic drama film directed byBalasekaranand starringTaraka Ratna,SharmiliandKrishna. Sharmilimade her Telugu debut with this film.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Taarak",
+      "director": "https://en.wikipedia.org/wiki/Balasekaran",
+      "music_director": "https://en.wikipedia.org/wiki/Mani_Sharma",
+      "lead_actor": "https://en.wikipedia.org/wiki/Taraka_Ratna"
+    }
+  },
+  {
+    "movie_name": "Dil",
+    "director": "V. V. Vinayak",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "Nitin,Neha,Prakash Raj",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "DilorDILmay refer to:",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Dil_(2003_film)",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Aithe",
+    "director": "Chandra Sekhar Yeleti",
+    "producer": "Gangaraju GunnamVenkat Dega",
+    "music_director": "Kalyani Malik",
+    "lyricist": "",
+    "cast": "Pavan MalhotraMohit ChaddaShashankAbhishekJanardhanSindhu Tolani",
+    "release_year": 2003,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Aithe...(transl.If so...) is a 2003 Indian Telugu-languagethriller filmwritten and directed byChandra Sekhar Yeletiin his directorial debut, and produced byGangaraju Gunnamunder his studio Just Yellow. The film's lead cast mostly consists of debutants, includingMohit Chadda,Shashank, Abhishek, Janardhan, andSindhu Tolani, whilePavan Malhotraplays a pivotal role.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Aithe",
+      "director": "https://en.wikipedia.org/wiki/Chandra_Sekhar_Yeleti",
+      "music_director": "https://en.wikipedia.org/wiki/Kalyani_Malik",
+      "lead_actor": "https://en.wikipedia.org/wiki/Pavan_Malhotra"
+    }
+  },
+  {
+    "movie_name": "Amma Nanna O Tamila Ammayi",
+    "director": "Puri Jagannadh",
+    "producer": "K. L. N. Raju",
+    "music_director": "Chakri",
+    "lyricist": "",
+    "cast": "Ravi TejaAsinJayasudhaPrakash Raj",
+    "release_year": 2003,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Amma Nanna O Tamila Ammayi(transl.Mother, Father And aTamilGirl) is a 2003 IndianTelugu-languagesports dramafilm directed byPuri Jagannadh. The film starsRavi Teja,AsinwithJayasudha,Prakash Raj,Ali, andSubbarajuplay supporting roles.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Amma_Nanna_O_Tamila_Ammayi",
+      "director": "https://en.wikipedia.org/wiki/Puri_Jagannadh",
+      "music_director": "https://en.wikipedia.org/wiki/Chakri_(music_director)",
+      "lead_actor": "https://en.wikipedia.org/wiki/Ravi_Teja"
+    }
+  },
+  {
+    "movie_name": "Johnny",
+    "director": "Pawan Kalyan",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "Pawan Kalyan,Renu Desai,Raghuvaran,M. S. Narayana",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Johnnyis anEnglish languagepersonal name. It is often a nickname, but from the 16th century it has sometimes been a given name in its own right for males and, less commonly, females.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Johnny_(2003_film)",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Ottesi Cheputunna",
+    "director": "E. Satthi Babu",
+    "producer": "K. Anil Kumar",
+    "music_director": "Vidyasagar",
+    "lyricist": "",
+    "cast": "SrikanthKanihaSivajiSunil",
+    "release_year": 2003,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Ottesi Cheputunna(transl.I swear and tell that) is a 2003IndianTelugu-languageromanticcomedy-drama filmdirected by E. Satthi Babu.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Ottesi_Cheputunna",
+      "director": "",
+      "music_director": "https://en.wikipedia.org/wiki/Vidyasagar_(composer)",
+      "lead_actor": "https://en.wikipedia.org/wiki/Srikanth_(Telugu_actor)"
+    }
+  },
+  {
+    "movie_name": "Maa Bapu Bommaku Pellanta",
+    "director": "Ravi Raja Pinisetty",
+    "producer": "P. D. Appachan",
+    "music_director": "Koti",
+    "lyricist": "",
+    "cast": "Ajay RaghavendraGayathri RaguramAravind Akash",
+    "release_year": 2003,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Maa Bapu Bommaku Pellanta(transl.OurBapudoll is getting married) is a 2003 IndianTelugu-languageromantic dramafilm directed byRavi Raja Pinisettyand produced byP. Appachanunder the Swarga Chitra banner.A remake of theMalayalamfilmNandanam(2002), it stars debutante Ajay Raghavendra alongsideGayatri Raguramin a central role, whileAravind Akashreprised his role asLord KrishnafromNandamam.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Maa_Bapu_Bommaku_Pellanta",
+      "director": "https://en.wikipedia.org/wiki/Ravi_Raja_Pinisetty",
+      "music_director": "https://en.wikipedia.org/wiki/Koti_(composer)",
+      "lead_actor": "https://en.wikipedia.org/wiki/Gayathri_Raguram"
+    }
+  },
+  {
+    "movie_name": "Nijam",
+    "director": "Teja",
+    "producer": "Teja",
+    "music_director": "R. P. Patnaik",
+    "lyricist": "",
+    "cast": "Mahesh BabuGopichandRakshitaRaasi",
+    "release_year": 2003,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Nijam(transl.Truth) is a 2003 IndianTelugu-languageaction filmwritten, directed and produced byTejaunder the Chitram Movies banner. The film starsMahesh Babu,Gopichand,Rakshita, andRaasi, with music was composed byR.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Nijam",
+      "director": "https://en.wikipedia.org/wiki/Teja_(film_director)",
+      "music_director": "https://en.wikipedia.org/wiki/R._P._Patnaik",
+      "lead_actor": "https://en.wikipedia.org/wiki/Mahesh_Babu"
+    }
+  },
+  {
+    "movie_name": "Ninne Ishtapaddanu",
+    "director": "Konda",
+    "producer": "K. L. NarayanaS. Gopal Reddy(Presenter)",
+    "music_director": "R. P. Patnaik",
+    "lyricist": "",
+    "cast": "TarunSridevi",
+    "release_year": 2003,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Ninne Ishtapaddanu(transl.I liked you) is a 2003 Telugu-language film directed by Konda and produced by KL Narayana under Sri Durga Arts. The film starsTarunandSrideviin the lead roles.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Ninne_Ishtapaddanu",
+      "director": "",
+      "music_director": "https://en.wikipedia.org/wiki/R._P._Patnaik",
+      "lead_actor": "https://en.wikipedia.org/wiki/Tarun_Kumar"
+    }
+  },
+  {
+    "movie_name": "Oka Raju Oka Rani",
+    "director": "Yogi",
+    "producer": "Ramoji Rao",
+    "music_director": "Chakri",
+    "lyricist": "",
+    "cast": "Ravi TejaNamitha",
+    "release_year": 2003,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Oka Raju Oka Rani(transl.A king, a queen) is a 2003 IndianTelugu-languageromantic comedy filmdirected by newcomerYogi. The film featuresRavi TejaandNamithain the lead roles.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Oka_Raju_Oka_Rani",
+      "director": "https://en.wikipedia.org/wiki/Yogie",
+      "music_director": "https://en.wikipedia.org/wiki/Chakri_(music_director)",
+      "lead_actor": "https://en.wikipedia.org/wiki/Ravi_Teja"
+    }
+  },
+  {
+    "movie_name": "Donga Ramudu & Party",
+    "director": "Vamsi",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "Srikanth,Laya,Chandra Mohan,Kaikala Satyanarayana",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Donga_Ramudu_and_Party",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Lakshmi Narasimha",
+    "director": "Jayanth C. Paranjee",
+    "producer": "Produced by Sri Ganesh Productions",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "Nandamuri Balakrishna,Asin Thottumkal,Prakash Raj,K. Vishwanath,Sunil,Brahmanandam",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Lakshmi Narasimha(Sanskrit:लक्ष्मीनरसिंह,romanized:Lakṣmīnarasiṃha) is an iconographical depiction ofNarasimha, the fourthavatarofVishnu, with his consortLakshmi, the goddess of prosperity.It is one of the five iconographical forms of Narasimha, among Jvala Narasimha,GandaberundaNarasimha, Ugra Narasimha, and Yoga Narasimha. In an alternate iteration of the legend of Narasimha, after he slaysHiranyakashipu, his fury is still unabated.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Lakshmi_Narasimha_(film)",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Anji",
+    "director": "Kodi Ramakrishna",
+    "producer": "Produced by MS Arts",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "Chiranjeevi,Namrata Shirodkar,Tinnu Anand,M. S. Narayana",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Anji_(film)",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Athade Oka Sainyam",
+    "director": "S. V. Krishna Reddy",
+    "producer": "K.  Atchi Reddy",
+    "music_director": "S.V. Krishna Reddy",
+    "lyricist": "",
+    "cast": "Jagapati BabuNeha",
+    "release_year": 2004,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Athade Oka Sainyam(transl.He's an Army)  is a 2004Telugu-languageaction comedy filmproduced byK . Atchi Reddyon SVK Films banner and directed byS.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Athade_Oka_Sainyam",
+      "director": "https://en.wikipedia.org/wiki/S._V._Krishna_Reddy",
+      "music_director": "",
+      "lead_actor": "https://en.wikipedia.org/wiki/Jagapati_Babu"
+    }
+  },
+  {
+    "movie_name": "Anandamanandamaye",
+    "director": "Srinu Vaitla",
+    "producer": "Ramoji Rao",
+    "music_director": "Koti",
+    "lyricist": "",
+    "cast": "AkashRenuka MenonJ. D. ChakravarthyPreeti Jhangiani",
+    "release_year": 2004,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Anandamanandamayeis a 2004 IndianTelugu-languageromanticcomedy dramafilm directed bySrinu Vaitlaand produced byRamoji Rao. It was released on 5 February 2004 under the banner ofUshakiran Movies.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Anandamanandamaye",
+      "director": "https://en.wikipedia.org/wiki/Srinu_Vaitla",
+      "music_director": "https://en.wikipedia.org/wiki/Koti_(composer)",
+      "lead_actor": "https://en.wikipedia.org/wiki/Jai_Akash"
+    }
+  },
+  {
+    "movie_name": "Tapana",
+    "director": "Tejas Dhanraj",
+    "producer": "Produced by Applause Entertainment",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "Prabhu Deva, Siddardha, Maahi, Seema, Archana",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Tapana_(film)",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Malliswari",
+    "director": "Vijaya Bhaskar",
+    "producer": "Produced by Suresh Productions",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "Venkatesh,Katrina Kaif,Kota Srinivasa Rao,Brahmanandam",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "MalliswariorMalleswarimay refer to:",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Malliswari_(2004_film)",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Satta",
+    "director": "Lakshman",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "Sai Kiran, Madurima, Kota Sreenivas Rao, Banerji",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Satta_(2004_film)",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Jai",
+    "director": "Teja",
+    "producer": "Produced by Chitram Movies",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "Navdeep,Santhoshi,Ayesha Jhulka",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "JaiorJAImay refer to:",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Jai_(2004_Telugu_film)",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Venky",
+    "director": "Srinu Vaitla",
+    "producer": "Atluri Purnachandra Rao",
+    "music_director": "Devi Sri Prasad",
+    "lyricist": "",
+    "cast": "Ravi TejaSnehaAshutosh Rana",
+    "release_year": 2004,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Venkyis a 2004 IndianTelugu-languagecomedythriller filmdirected bySrinu Vaitlaand produced byAtluri Purnachandra Rao. The script was written by Srinu Vaitla,Kona Venkat, andGopimohan.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Venky",
+      "director": "https://en.wikipedia.org/wiki/Srinu_Vaitla",
+      "music_director": "https://en.wikipedia.org/wiki/Devi_Sri_Prasad",
+      "lead_actor": "https://en.wikipedia.org/wiki/Ravi_Teja"
+    }
+  },
+  {
+    "movie_name": "Kaasi",
+    "director": "Lakshmi Srinivas",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "J. D. Chakravarthy,Keerthi Chawla",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Kaasi_(2004_film)",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Nenunnanu",
+    "director": "V. N. Aditya",
+    "producer": "D. Sivaprasad Reddy",
+    "music_director": "M. M. Keeravani",
+    "lyricist": "",
+    "cast": "Nagarjuna AkkineniShriya SaranAarthi AgarwalMukesh RishiSubbaraju",
+    "release_year": 2004,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Nenunnanu(transl.I Am There) is a 2004 IndianTelugu-languageromantic comedy filmdirected byV. Aditya, and produced by D.Sivaprasad Reddy under the Kamakshi Movies banner.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Nenunnanu",
+      "director": "https://en.wikipedia.org/wiki/V._N._Aditya",
+      "music_director": "https://en.wikipedia.org/wiki/M._M._Keeravani",
+      "lead_actor": "https://en.wikipedia.org/wiki/Nagarjuna_(actor)"
+    }
+  },
+  {
+    "movie_name": "Puttintiki Ra Chelli",
+    "director": "Kodi Ramakrishna",
+    "producer": "R. S. GoudBasavraj",
+    "music_director": "S. A. Rajkumar",
+    "lyricist": "",
+    "cast": "Arjun SarjaMeenaSwati",
+    "release_year": 2004,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Puttintiki Raa Chelliis a 2004 IndianTelugu-languagedrama filmdirected byKodi Ramakrishnaand produced by R. Goud and Basavraj.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Puttintiki_Ra_Chelli",
+      "director": "https://en.wikipedia.org/wiki/Kodi_Ramakrishna",
+      "music_director": "https://en.wikipedia.org/wiki/S._A._Rajkumar",
+      "lead_actor": "https://en.wikipedia.org/wiki/Arjun_Sarja"
+    }
+  },
+  {
+    "movie_name": "Kushi Kushiga",
+    "director": "G. Ram Prasad",
+    "producer": "Aditya Ram",
+    "music_director": "S. A. Rajkumar",
+    "lyricist": "",
+    "cast": "Jagapati BabuVenuRamya KrishnaSangeethaNikita Thukral",
+    "release_year": 2004,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Kushi Kushiga(transl.Happy happily) is a 2004 IndianTelugu-languageaction comedy filmdirected by G. Ram Prasad.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Kushi_Kushiga",
+      "director": "",
+      "music_director": "https://en.wikipedia.org/wiki/S._A._Rajkumar",
+      "lead_actor": "https://en.wikipedia.org/wiki/Jagapati_Babu"
+    }
+  },
+  {
+    "movie_name": "Preminchukunnam Pelliki Randi",
+    "director": "Relangi Narasimha Rao",
+    "producer": "Produced by Nithya Movies",
+    "music_director": "Koti",
+    "lyricist": "",
+    "cast": "Aditya OmRekhaVijay SaiRevathi",
+    "release_year": 2004,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Preminchukunnam Pelliki Randi(transl.We fell in love, come to the wedding) is a 2004 Indian Telugu-language romantic drama film directed byRelangi Narasimha Raoand starringAditya Om,Rekha,Vijay Saiand newcomer Revathy. This marks the return of the director after a gap of three years.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Preminchukunnam_Pelliki_Randi",
+      "director": "https://en.wikipedia.org/wiki/Relangi_Narasimha_Rao",
+      "music_director": "https://en.wikipedia.org/wiki/Koti_(composer)",
+      "lead_actor": "https://en.wikipedia.org/wiki/Aditya_Om"
+    }
+  },
+  {
+    "movie_name": "Seshadri Naidu",
+    "director": "Suresh Varma",
+    "producer": "Santha Kumari Hari",
+    "music_director": "Lalith Suresh",
+    "lyricist": "",
+    "cast": "SrihariNanditha Jennifer",
+    "release_year": 2004,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Seshadri Naiduis a 2004 IndianTelugu-languageaction drama filmdirected by Suresh Varma and starringSrihariandNanditha Jennifer. The film was released on 23 May 2004 to negative reviews and was a box office flop.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Seshadri_Naidu",
+      "director": "",
+      "music_director": "",
+      "lead_actor": "https://en.wikipedia.org/wiki/Srihari"
+    }
+  },
+  {
+    "movie_name": "Pedababu",
+    "director": "Paruchuri Murali",
+    "producer": "M. L. Kumar Chowdary",
+    "music_director": "Chakri",
+    "lyricist": "",
+    "cast": "Jagapathi BabuKalyani",
+    "release_year": 2004,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Pedababuis a 2004 IndianTelugu-languageaction drama film, produced by M.L. Kumar Chowdary on Sri Keerthi Creations banner and directed by Paruchuri Murali.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Pedababu",
+      "director": "",
+      "music_director": "https://en.wikipedia.org/wiki/Chakri_(music_director)",
+      "lead_actor": "https://en.wikipedia.org/wiki/Jagapathi_Babu"
+    }
+  },
+  {
+    "movie_name": "Naani",
+    "director": "S. J. Suryah",
+    "producer": "Manjula GhattamaneniLawrence Ram (Assistant Director)",
+    "music_director": "A. R. Rahman",
+    "lyricist": "",
+    "cast": "Mahesh BabuAmeesha PatelDevayani",
+    "release_year": 2004,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Naaniis a 2004 IndianTelugu-languagescience fictionromantic comedyfilm directed byS. Suryahand starringMahesh Babuin adual roleas father and son, alongsideAmeesha PatelandDevayani.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Naani",
+      "director": "https://en.wikipedia.org/wiki/S._J._Suryah",
+      "music_director": "https://en.wikipedia.org/wiki/A._R._Rahman",
+      "lead_actor": "https://en.wikipedia.org/wiki/Mahesh_Babu"
+    }
+  },
+  {
+    "movie_name": "Adavi Ramudu",
+    "director": "B. Gopal",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "Prabhas,Aarti Agarwal,Nassar, Seema",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Adavi Ramudumay refer to:",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Adavi_Ramudu_(2004_film)",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Oka Pellam Muddu Rendo Pellam Vaddu",
+    "director": "Kongarapi Venkata Ramana",
+    "producer": "Dammalapati Srinivasa Rao",
+    "music_director": "Vandemataram Srinivas",
+    "lyricist": "",
+    "cast": "Rajendra PrasadRaasiGurleen Chopra",
+    "release_year": 2004,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Oka Pellam Muddu Rendo Pellam Vaddu(transl.One wife is enough, don't have a second one) is 2004Telugu-languagecomedy filmproduced by Dammalapati Srinivasa Rao on Sai Krishna Productions banner and directed by Kongarapi Venkata Ramana.It starsRajendra Prasad,Raasi,Gurleen Choprawith music composed byVandemataram Srinivas. The film was recorded as a flop at the box office.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Oka_Pellam_Muddu_Rendo_Pellam_Vaddu",
+      "director": "",
+      "music_director": "https://en.wikipedia.org/wiki/Vandemataram_Srinivas",
+      "lead_actor": "https://en.wikipedia.org/wiki/Rajendra_Prasad_(actor)"
+    }
+  },
+  {
+    "movie_name": "Samba",
+    "director": "V. V. Vinayak",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "Jr. NTR,Genelia D'Souza,Bhoomika Chawla,Prakash Raj",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Samba(Portuguese pronunciation:[ˈsɐ̃bɐ]ⓘ) is a broad term for many of the rhythms that compose the better known Brazilian music genres that originated in theAfro-Braziliancommunities ofBahiain the late 19th century and early 20th century.It is a name or prefix used for several rhythmic variants, such assamba urbano carioca(urban Carioca samba),samba de roda(sometimes also calledrural samba),among many other forms of samba, mostly originated in theRio de Janeiroand Bahia states. Having its roots in West African musical traditions,especially those linked to the primitive rural sambaof thecolonialandimperialperiods,is considered one of the most important cultural phenomena in Braziland one of the country symbols.Present in thePortuguese languageat least since the 19th century, the word \"samba\" was originally used to designate a \"popular dance\".Over time, its meaning has been extended to a \"batuque-like circle dance\", adance style, and also to a \"music genre\".This process of establishing itself as a musical genre began in the 1910sand it had its inaugural landmark in the song \"Pelo Telefone\", launched in 1917.Despite being identified by its creators, the public, and the Brazilian music industry as \"samba\", this pioneering style was much more connected from the rhythmic and instrumental point of view tomaxixethan to samba itself.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Samba_(2004_film)",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Andaru Dongale Dorikite",
+    "director": "Nidhi Prasad",
+    "producer": "Harsha Reddy",
+    "music_director": "Chakri",
+    "lyricist": "",
+    "cast": "Rajendra PrasadPrabhu DevaKiran RathodAnkithaK.Nagababu",
+    "release_year": 2004,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Andaru Dongale Dorikite(transl.Everyone are Thieves when they are Caught) is a 2004 IndianTelugu-languagecomedy film, produced by Geo Media and directed by Nidhi Prasad. It starsRajendra PrasadandPrabhu Devain lead roles withKiran Rathod,AnkithaandK.Nagababuplaying supporting roles.The music is composed byChakri.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Andaru_Dongale_Dorikite",
+      "director": "",
+      "music_director": "https://en.wikipedia.org/wiki/Chakri_(composer)",
+      "lead_actor": "https://en.wikipedia.org/wiki/Rajendra_Prasad_(actor)"
+    }
+  },
+  {
+    "movie_name": "Dhavala Satyam",
+    "director": "Madala Ravi, Madala Ranga Rao,Gurleen Chopra,Chandra Mohan",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Davala Satyamis an Indian film director, producer and screenplay writer. He has worked predominantly inTelugu cinemasince the early 1980s.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Dhavala_Satyam",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Bhadradri Ramudu",
+    "director": "Suresh Krissna",
+    "producer": "Maganti Gopinath",
+    "music_director": "Sri",
+    "lyricist": "",
+    "cast": "Taraka RatnaRadhikaVanisri",
+    "release_year": 2004,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Bhadradri Ramuduis a 2004 IndianTeluguromantic action filmdirected bySuresh Krissnaand starringTaraka Ratna,Radhika, andVanisri. The music  composed bySri.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Bhadradri_Ramudu",
+      "director": "https://en.wikipedia.org/wiki/Suresh_Krissna",
+      "music_director": "https://en.wikipedia.org/wiki/Sri_(composer)",
+      "lead_actor": "https://en.wikipedia.org/wiki/Taraka_Ratna"
+    }
+  },
+  {
+    "movie_name": "M. S. Narayana",
+    "director": "Vikram, Aditi Agarwal,Mounika,Suman,Ponnambalam",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Narayana(16 April 1951 – 23 January 2015) (Mallavarapu Surya Narayana) was an Indian actor and comedian  who worked inTelugu cinema.Narayana worked in over 750 films in his career spanning 23 years. He died on 23 January 2015 due to organ failure inHyderabad, India.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/M._S._Narayana",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Santhi Sandesam",
+    "director": "Chandra Shekar Reddy",
+    "producer": "Shakamuri Mallikarjun Rao",
+    "music_director": "Vandemataram Srinivas",
+    "lyricist": "",
+    "cast": "KrishnaRamyasri",
+    "release_year": 2004,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Santhi Sandesam(English: Message of Peace) is a 2004 IndianTelugu-language biographical film directed by P. Chandrasekhar Reddy.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Santhi_Sandesam",
+      "director": "",
+      "music_director": "https://en.wikipedia.org/wiki/Vandemataram_Srinivas",
+      "lead_actor": "https://en.wikipedia.org/wiki/Krishna_(Telugu_actor)"
+    }
+  },
+  {
+    "movie_name": "Swamy",
+    "director": "V. R. Pratap",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "Nandamuri Harikrishna,Meena,Aamani,Uma, Rajiv Kanakala",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Swami([sʋaːmiː];Sanskrit:स्वामी,romanized:svāmī; sometimes abbreviatedsw.) inHinduismis an honorific title given to anasceticwho has chosen thepath of renunciation(sanyāsa).It is used either before or after the subject's name (usually an adopted religious name). An alternative form,swamini(svāmini), is sometimes used by female renunciates.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Swamy_(2004_film)",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Sri Anjaneyam",
+    "director": "Krishna Vamsi",
+    "producer": "Krishna Vamsi",
+    "music_director": "Mani Sharma",
+    "lyricist": "",
+    "cast": "ArjunNithiinCharmy Kaur",
+    "release_year": 2004,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Sri Anjaneyam[a]is a 2004 IndianTelugu-languagefantasyaction filmwritten, directed, and produced byKrishna Vamsi. It starsArjun Sarja,NithiinandCharmme Kaur.Prakash Raj,Ramya Krishna, Pilla Prasad,Chandra Mohan, andL.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Sri_Anjaneyam",
+      "director": "https://en.wikipedia.org/wiki/Krishna_Vamsi",
+      "music_director": "https://en.wikipedia.org/wiki/Mani_Sharma",
+      "lead_actor": "https://en.wikipedia.org/wiki/Arjun_Sarja"
+    }
+  },
+  {
+    "movie_name": "Gharshana",
+    "director": "Gautham Vasudev Menon",
+    "producer": "G. SivarajuC. Venkataraju",
+    "music_director": "Harris Jayaraj",
+    "lyricist": "",
+    "cast": "VenkateshAsin",
+    "release_year": 2004,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Gharshana[a](transl.'Friction' or 'Clash') is a 2004 IndianTelugu-languageaction thriller filmproduced by G. Sivaraju, C.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Gharshana",
+      "director": "https://en.wikipedia.org/wiki/Gautham_Vasudev_Menon",
+      "music_director": "https://en.wikipedia.org/wiki/Harris_Jayaraj",
+      "lead_actor": "https://en.wikipedia.org/wiki/Venkatesh_(actor)"
+    }
+  },
+  {
+    "movie_name": "Suchitra Chandrabose",
+    "director": "Gowtham,Rathi,Brahmanandam",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Suchitra Chandraboseis an Indian choreographer, and film director fromAndhra Pradesh. She is married to lyricistChandrabose.She also directed the filmPallakilo Pellikuthuru.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Suchitra_Chandrabose",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Naa Autograph",
+    "director": "S. Gopal Reddy",
+    "producer": "Bellamkonda Suresh",
+    "music_director": "M. M. Keeravani",
+    "lyricist": "",
+    "cast": "Ravi TejaBhumika ChawlaGopikaMallikaKanihaPrakash Raj",
+    "release_year": 2004,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Naa Autograph Sweet Memories(transl.My Autograph) is a 2004 IndianTelugu-languageromantic drama filmdirected by S. Gopal Reddy.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Naa_Autograph",
+      "director": "",
+      "music_director": "https://en.wikipedia.org/wiki/M._M._Keeravani",
+      "lead_actor": "https://en.wikipedia.org/wiki/Ravi_Teja"
+    }
+  },
+  {
+    "movie_name": "Intlo Srimathi Veedhilo Kumari",
+    "director": "K. Vasu",
+    "producer": "Allu AravindC. Ashwani Dutt",
+    "music_director": "Ghantadi Krishna",
+    "lyricist": "",
+    "cast": "SrikanthPrabhu DevaAarti Chhabria",
+    "release_year": 2004,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Intlo Srimathi Veedhilo Kumariis a 2004Telugu-languagecomedy filmdirected byK. It starsSrikanth,Prabhu DevaandAarti Chhabria.A remake ofPriyadarshan's 2003 Hindi filmHungama, which itself borrowed its story from the director'sPoochakkoru Mookkuthi(1984).",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Intlo_Srimathi_Veedhilo_Kumari",
+      "director": "https://en.wikipedia.org/wiki/K._Vasu",
+      "music_director": "",
+      "lead_actor": "https://en.wikipedia.org/wiki/Srikanth_(Telugu_actor)"
+    }
+  },
+  {
+    "movie_name": "Arjun",
+    "director": "Gunasekhar",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "Mahesh Babu,Keerthi Reddy,Shriya Saran,Prakash Raj",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "ArjuniorArjunaimay refer to a person from Mahabharata",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Arjun_(2004_film)",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Shivashankar",
+    "director": "H. R. Bhargava",
+    "producer": "BhargavaRajaram",
+    "music_director": "Rajan–Nagendra",
+    "lyricist": "",
+    "cast": "VishnuvardhanShobhanaRamesh BhatMukhyamantri Chandru",
+    "release_year": 1990,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Shivashankaris a 1990 IndianKannada-language film, directed byH. Bhargavaand produced by Bhargava and Rajaram.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Shiva_Shankar_(film)",
+      "director": "https://en.wikipedia.org/wiki/H._R._Bhargava",
+      "music_director": "https://en.wikipedia.org/wiki/Rajan%E2%80%93Nagendra",
+      "lead_actor": "https://en.wikipedia.org/wiki/Vishnuvardhan_(actor)"
+    }
+  },
+  {
+    "movie_name": "143 (and I miss You)",
+    "director": "Puri Jagannadh",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "Sairam Shankar,Samiksha,Flora",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/143_(2004_film)",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Gudumba Shankar",
+    "director": "Veera Shankar",
+    "producer": "Nagendra Babu",
+    "music_director": "Mani Sharma",
+    "lyricist": "",
+    "cast": "Pawan KalyanMeera JasmineAshish Vidyarthi",
+    "release_year": 2004,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Gudumba Shankaris a 2004 IndianTelugu-languageromantic comedy filmdirected byVeera Shankarand produced byNagendra BabuunderAnjana Productionsbanner.Pawan Kalyanplays thetitle role, wrote the screenplay, and choreographed three songs and the action scenes. The film also starsMeera JasmineandAshish VidyarthiwhileSayaji Shinde,Brahmanandam, andAliplay supporting roles.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Gudumba_Shankar",
+      "director": "https://en.wikipedia.org/wiki/Veera_Shankar_Bairisetty",
+      "music_director": "https://en.wikipedia.org/wiki/Mani_Sharma",
+      "lead_actor": "https://en.wikipedia.org/wiki/Meera_Jasmine"
+    }
+  },
+  {
+    "movie_name": "Sye",
+    "director": "S. S. Rajamouli",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "Nithiin,Genelia D'Souza,Pradeep Rawat",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "SyeorSYEmay refer to:",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Sye_(2004_film)",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Vikraman",
+    "director": "Venu Thottempudi,Ashima Bhalla,Abhirami,Kiran Rathod",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Vikramanis an Indianfilm directorand screenwriter primarily working inTamil cinema. He worked as an assistant to actor and directorR.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Vikraman",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Anand",
+    "director": "Sekhar Kammula",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "Raja,Kamalinee Mukherjee",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Anand_(2004_film)",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Jayanth C. Paranjee",
+    "director": "Chiranjeevi,Srikanth,Sonali Bendre,Paresh Rawal",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Paranjee(born 21 July 1957) is anIndian filmdirector known for his works predominantly inTelugu cinema. Paranji was born and raised inBangalore,his mother hailed from the city, and he spent his early years living near the Movieland Theatre inGandhinagar.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Jayanth_C._Paranjee",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Mr & Mrs Sailaja Krishnamurthy",
+    "director": "Siva Nageswara Rao",
+    "producer": "Atluri Purnachandra Rao",
+    "music_director": "Rohit Raj",
+    "lyricist": "",
+    "cast": "SivajiLaila",
+    "release_year": 2004,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Mr & Mrs Sailaja Krishnamurthyis a 2004 IndianTelugu-languageromantic dramafilm which starsSivajiandLaila. This film was directed by directorSiva Nageswara Rao.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Mr_%26_Mrs_Sailaja_Krishnamurthy",
+      "director": "https://en.wikipedia.org/wiki/Siva_Nageswara_Rao",
+      "music_director": "",
+      "lead_actor": "https://en.wikipedia.org/wiki/Sivaji_(Telugu_actor)"
+    }
+  },
+  {
+    "movie_name": "Andarivaadu",
+    "director": "Srinu Vaitla",
+    "producer": "Allu Aravind",
+    "music_director": "Devi Sri Prasad",
+    "lyricist": "",
+    "cast": "ChiranjeeviTabuRimi SenRakshita",
+    "release_year": 2005,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Andarivaadu: Man of the Masses(transl.Everyone's man) is a 2005 IndiaTelugu-languageactioncomedy dramafilm directed bySrinu Vaitla. The film starsChiranjeevi,Tabu,Rimi Sen, andRakshitawhilePrakash Raj,Sunil,Sarath Babu,Sayaji Shinde,SameerandPradeep Rawatplay supporting roles.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Andarivaadu",
+      "director": "https://en.wikipedia.org/wiki/Srinu_Vaitla",
+      "music_director": "https://en.wikipedia.org/wiki/Devi_Sri_Prasad",
+      "lead_actor": "https://en.wikipedia.org/wiki/Chiranjeevi"
+    }
+  },
+  {
+    "movie_name": "Athadu",
+    "director": "Trivikram Srinivas",
+    "producer": "Duggirala KishoreM. Ram Mohan",
+    "music_director": "Mani Sharma",
+    "lyricist": "",
+    "cast": "Mahesh BabuTrishaPrakash RajSonu Sood",
+    "release_year": 2005,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Athadu(transl.Him) is a 2005 IndianTelugu-languageaction comedythriller filmwritten and directed byTrivikram Srinivasand produced byJayabheri Arts. The film starsMahesh Babuas ahitmanhired to stage the assassination of a politician, only to be framed for the actual murder, forcing him to assume a new identity while evading the law.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Athadu",
+      "director": "https://en.wikipedia.org/wiki/Trivikram_Srinivas",
+      "music_director": "https://en.wikipedia.org/wiki/Mani_Sharma",
+      "lead_actor": "https://en.wikipedia.org/wiki/Mahesh_Babu"
+    }
+  },
+  {
+    "movie_name": "Nuvvostanante Nenoddantana",
+    "director": "Prabhu Deva",
+    "producer": "M. S. Raju",
+    "music_director": "Devi Sri Prasad",
+    "lyricist": "",
+    "cast": "SrihariSiddharthTrisha",
+    "release_year": 2005,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Nuvvostanante Nenoddantana[a](pronounced[nuvːostaːnaṇʈeːneːnodːaṇʈaːnaː];transl.If you wish to come, would I refuse?) is a 2005 IndianTelugu-languageromantic comedyfilmdirected byPrabhu Devain his directorial debut and produced byM. RajuunderSumanth Art Productions.The film starsSrihari,Siddharth, andTrisha.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Nuvvostanante_Nenoddantana",
+      "director": "https://en.wikipedia.org/wiki/Prabhu_Deva",
+      "music_director": "https://en.wikipedia.org/wiki/Devi_Sri_Prasad",
+      "lead_actor": "https://en.wikipedia.org/wiki/Srihari"
+    }
+  },
+  {
+    "movie_name": "Jai Chiranjeeva",
+    "director": "K. Vijaya Bhaskar",
+    "producer": "C. Aswani Dutt",
+    "music_director": "Mani Sharma",
+    "lyricist": "",
+    "cast": "ChiranjeeviSameera ReddyBhumika ChawlaArbaaz Khan",
+    "release_year": 2005,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Jai Chiranjeevais a 2005 IndianTelugu-languageaction comedy filmdirected byK. Vijaya Bhaskarand produced by Vyjayanthi Movies.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Jai_Chiranjeeva",
+      "director": "https://en.wikipedia.org/wiki/K._Vijaya_Bhaskar",
+      "music_director": "https://en.wikipedia.org/wiki/Mani_Sharma",
+      "lead_actor": "https://en.wikipedia.org/wiki/Chiranjeevi"
+    }
+  },
+  {
+    "movie_name": "Evadi Gola Vaadidhi",
+    "director": "E. V. V. Satyanarayana",
+    "producer": "Sridhar Lagadapati",
+    "music_director": "Kamalakar",
+    "lyricist": "",
+    "cast": "Aryan RajeshDeepika",
+    "release_year": 2005,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Evadi Gola Vaadidhiis a 2005Telugu languagecomedy filmdirectedbyE.V.V. Satyanarayana.It starsAryan Rajeshand Deepika supported byChalapathi Rao,Brahmanandam,Kondavalasa,AliandJaya Prakash Reddy.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Evadi_Gola_Vaadidhi",
+      "director": "https://en.wikipedia.org/wiki/E._V._V._Satyanarayana",
+      "music_director": "",
+      "lead_actor": "https://en.wikipedia.org/wiki/Aryan_Rajesh"
+    }
+  },
+  {
+    "movie_name": "Athanokkade",
+    "director": "Surender Reddy",
+    "producer": "Nandamuri Janaki Ram",
+    "music_director": "Mani Sharma",
+    "lyricist": "",
+    "cast": "Kalyan RamSindu TolaniAshish Vidyarthi",
+    "release_year": 2005,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Athanokkade(transl.He's the only one) is a 2005 IndianTelugu-languageaction filmwritten and directed bySurender Reddyand produced by Nandamuri Janaki Ram underN. It starsNandamuri Kalyan Ram, alongsideSindhu Tolani,Ashish Vidyarthi,Prakash Raj,Chandra Mohan,Rajyalakshmi,Brahmanandam,Surya,Narsing Yadav,Ahuti PrasadandAjay.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Athanokkade",
+      "director": "https://en.wikipedia.org/wiki/Surender_Reddy",
+      "music_director": "https://en.wikipedia.org/wiki/Mani_Sharma",
+      "lead_actor": "https://en.wikipedia.org/wiki/Kalyan_Ram"
+    }
+  },
+  {
+    "movie_name": "Balu",
+    "director": "A. Karunakaran",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "Pawan Kalyan,Shriya Saran,Neha Oberoi,Gulshan Grover,Milind Gunaji",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Balu_(film)",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Evadi Gola Vaadidi",
+    "director": "E. V. V. Satyanarayana",
+    "producer": "Sridhar Lagadapati",
+    "music_director": "Kamalakar",
+    "lyricist": "",
+    "cast": "Aryan RajeshDeepika",
+    "release_year": 2005,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Evadi Gola Vaadidhiis a 2005Telugu languagecomedy filmdirectedbyE.V.V. Satyanarayana.It starsAryan Rajeshand Deepika supported byChalapathi Rao,Brahmanandam,Kondavalasa,AliandJaya Prakash Reddy.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Evadi_Gola_Vaadidi",
+      "director": "https://en.wikipedia.org/wiki/E._V._V._Satyanarayana",
+      "music_director": "",
+      "lead_actor": "https://en.wikipedia.org/wiki/Aryan_Rajesh"
+    }
+  },
+  {
+    "movie_name": "Pandem",
+    "director": "Sabapathy Dekshinamurthy",
+    "producer": "Valluripalli Ramesh Babu",
+    "music_director": "Chakri",
+    "lyricist": "",
+    "cast": "Jagapati BabuKalyani",
+    "release_year": 2005,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Pandem(transl.A Bet) is a 2005 IndianTelugu-languageromantic comedyfilm directed bySabapathy Dekshinamurthyin his Telugu debut. It starsJagapati Babu,Kalyaniand music composed byChakri.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Pandem",
+      "director": "https://en.wikipedia.org/wiki/Sabapathy_Dekshinamurthy",
+      "music_director": "https://en.wikipedia.org/wiki/Chakri_(music_director)",
+      "lead_actor": "https://en.wikipedia.org/wiki/Jagapati_Babu"
+    }
+  },
+  {
+    "movie_name": "Orey Pandu",
+    "director": "S. V. Krishna Reddy",
+    "producer": "Gireesh Kumar Sanghi",
+    "music_director": "Anand Raj Anand",
+    "lyricist": "",
+    "cast": "SachinSandali Sinha",
+    "release_year": 2005,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Orey Pandu(transl.Hey Pandu) is a 2005 Indian Telugu-language romantic drama film directed byS. Krishna Reddyand starringSachinandSandali Sinha.The film is a remake of the Hindi filmKoi...",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Orey_Pandu",
+      "director": "https://en.wikipedia.org/wiki/S._V._Krishna_Reddy",
+      "music_director": "https://en.wikipedia.org/wiki/Anand_Raj_Anand",
+      "lead_actor": "https://en.wikipedia.org/wiki/Sachiin_J._Joshi"
+    }
+  },
+  {
+    "movie_name": "Dhairyam",
+    "director": "Teja",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "Nitin,Raima Sen,Tanikella Bharani",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Dhairyammay refer to these in Indian cinema:",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Dhairyam_(2005_film)",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Sankranti",
+    "director": "Muppalaneni Siva",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "Venkatesh,Sneha,Siva Balaji,Sharwanand,Srikanth,Sangeetha",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Sankranti(Sanskrit:संक्रान्ति,romanized:Saṁkrānti) refers to the transmigration of the sun from one zodiac to another inIndian astronomy. InSaurmanavarsha(Hindu Solar year), there are twelve Sankrantis corresponding with twelve months of a year.The Sankrantis can be broadly classified into four main categories:Ayan(Solstice),Vishuva(Equinox),VishupadiandShadshitimukhisankrantis.Each Sankranti is marked as the beginning of a month in thesidereal solar calendarsfollowed inSouth Indianstates:Andhra Pradesh,Telangana,Tamil Nadu,Kerala,Karnataka; Himalayan states:Jammu region,Himachal Pradesh,Uttarakhand,North Punjaband states ofEastern India:Odisha,Mithilaregion ofBiharandNepal.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Sankranti_(film)",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Sravanamasam",
+    "director": "Posani Krishna Murali",
+    "producer": "Posani Krishna Murali",
+    "music_director": "Vandemataram Srinivas",
+    "lyricist": "",
+    "cast": "Karthikeya GoudGajalaHarikrishnaKrishnaKalyani",
+    "release_year": 2005,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Sravanamasam(transl.Month ofSravana) is a 2005 Indian Telugu-language family drama film written, directed and produced byPosani Krishna Murali. It stars Karthikeya Goud,Gajala,Harikrishna,KrishnaandKalyani.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Sravanamasam",
+      "director": "https://en.wikipedia.org/wiki/Posani_Krishna_Murali",
+      "music_director": "https://en.wikipedia.org/wiki/Vandemataram_Srinivas",
+      "lead_actor": "https://en.wikipedia.org/wiki/Gajala"
+    }
+  },
+  {
+    "movie_name": "Youth",
+    "director": "J. Jitendra",
+    "producer": "Sri Siva Kesava (SSK) Films",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "Vikram, Sri Harsha,Lahari, Sishwa",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Youthis the time oflifewhen one is young. The word, youth, can also mean the time betweenchildhoodandadulthood(maturity), but it can also refer to one's peak, in terms of health or the period of life known as being ayoung adult.Youth is also defined as \"the appearance, freshness, vigor, spirit, etc., characteristic of one, who is young\".Its definitions of a specific age range varies, as youth is not definedchronologicallyas a stage that can be tied to specific age ranges; nor can its end point be linked to specific activities, such as takingunpaid work, or havingsexual relations.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Youth_(2005_film)",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Chakram",
+    "director": "Krishna Vamsi",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "Prabhas,Asin Thottumkal,Charmme",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Thechakram(Sanskrit:cakra, cakram;Punjabi:cakkra, cakkram) is a throwingweaponfrom theIndian subcontinent. It is circular with a sharpened outer edge and a diameter of12–30 centimetres (4+1⁄2–12 inches).",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Chakram_(2005_film)",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Soggadu",
+    "director": "Ravi Babu",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "Tarun,Aarti Agarwal",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Soggadu(lit.'infected') may refer to:",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Soggadu_(2005_film)",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Bunny",
+    "director": "V. V. Vinayak",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "Allu Arjun,Gowri Munjal,Prakash Raj",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Rabbits, orbunnies, are smallmammalsin thefamilyLeporidae(which also includes thehares), which is in theorderLagomorpha(which also includespikas). They are familiar throughout the world as a small herbivore, a prey animal, a domesticated form of livestock, and a pet, having a widespread effect onecologiesand cultures.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Bunny_(2005_film)",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Ayodhya",
+    "director": "Kodi Ramakrishna",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "Krishna,Vadde Naveen,Rathi",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Ayodhya(Hindi:Ayodhyā,pronounced[ɐˈjoːd̪ʱjɐː]ⓘ) is a city situated on the banks of theSarayu riverin theIndian stateofUttar Pradesh. It is the administrative headquarters of theAyodhya districtas well as theAyodhya divisionofUttar Pradesh, India.Ayodhya became the toptourist destinationof Uttar Pradesh with 110 million visitors in the first half of 2024, surpassingVaranasi.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Ayodhya_(2005_Telugu_film)",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Subash Chandra Bose",
+    "director": "K. Raghavendra Rao",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "Venkatesh,Genelia D'Souza,Shriya Saran,Prakash Raj",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Subhas Chandra Bose[e](23 January 1897 – 18 August 1945) was an Indiananti-colonial nationalistwhose defiance ofBritish authority in Indiamade him a hero among many Indians,[i]but his wartime alliances withNazi Germanyand theEmpire of Japanleft a legacy vexed byauthoritarianism,[m]antisemitism,[s]andmilitary failure.[w]The honorificNetaji(Hindustanifor \"Respected Leader\") was first applied to Bose in Germany in early 1942—by the Indian soldiers of theIndische Legionand by the German and Indian officials in theSpecial Bureau for Indiain Berlin. It is now used throughout India.[x]",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Subash_Chandra_Bose_(film)",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Hungama",
+    "director": "S. V. Krishna Reddy",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "Venu Madhav",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Hungamamay refer to:",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Hungama_(2005_film)",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Bhadra",
+    "director": "Boyapati Srinu",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "Ravi Teja,Meera Jasmine,Prakash Raj,Pradeep Rawat",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Bhadra[a]is aSanskritword meaning 'good', 'fortune' or 'auspicious'.It is also the name of many men, women and objects inHinduism. Bhadra was a king ofChedi Kingdomwho participated in theKurukshetra Warfrom the side of thePandavas.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Bhadra_(2005_film)",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Narasimhudu",
+    "director": "B. Gopal",
+    "producer": "Chengala Venkat Rao",
+    "music_director": "Mani Sharma",
+    "lyricist": "",
+    "cast": "N. T. Rama Rao Jr.Ameesha PatelSameera Reddy",
+    "release_year": 2005,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Narasimhuduis a 2005 IndianTelugu-languageaction filmdirected byB. The film featuresN.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Narasimhudu",
+      "director": "https://en.wikipedia.org/wiki/B._Gopal",
+      "music_director": "https://en.wikipedia.org/wiki/Mani_Sharma",
+      "lead_actor": "https://en.wikipedia.org/wiki/N._T._Rama_Rao_Jr."
+    }
+  },
+  {
+    "movie_name": "Jagapathi",
+    "director": "Jonnalagadda Srinivasa Rao",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "Jagapati Babu,Rakshita,Sai Kiran,Navneet Kaur,Pradeep Rawat",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Jagapati",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Anukokunda Oka Roju",
+    "director": "Chandra Sekhar Yeleti",
+    "producer": "Gunnam GangarajuVenkat Dega",
+    "music_director": "M. M. Keeravani",
+    "lyricist": "",
+    "cast": "CharmyJagapathi BabuShashank",
+    "release_year": 2005,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Anukokunda Oka Roju(transl.Unexpectedly, one day) is a 2005 IndianTelugu-languagemysterythrillerfilm written and directed byChandra Sekhar Yeleti. Produced byGunnam Gangarajuand Venkat Dega under the Just Yellow banner, the film starsCharmy,Jagapathi Babu, andShashank, with music composed byM.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Anukokunda_Oka_Roju",
+      "director": "https://en.wikipedia.org/wiki/Chandra_Sekhar_Yeleti",
+      "music_director": "https://en.wikipedia.org/wiki/M._M._Keeravani",
+      "lead_actor": "https://en.wikipedia.org/wiki/Charmy_Kaur"
+    }
+  },
+  {
+    "movie_name": "Kanmani",
+    "director": "Vadde Naveen,Sangeetha,Anjana,Sudha,M. S. Narayana",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Kanmanimay refer to:",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Kanmani_(director)",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "A Film by Aravind",
+    "director": "Sekhar Suri",
+    "producer": "Maroju Sridhar RaoK. S. Rama Rao(Presenter)",
+    "music_director": "Vijay Kurakula",
+    "lyricist": "",
+    "cast": "Rajiv KanakalaRishiSherlyn ChopraGhazal Srinivas",
+    "release_year": 2005,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "A Film by Aravindis a 2005 IndianTelugu-languagehorrorthrillerfilm written and directed bySekhar Suri. The film featuresRajeev Kanakala,Rishi,Sherlyn Chopra, andGhazal Srinivasin key roles.The story follows Aravind, a filmmaker, and his childhood friend Rishi, a movie star, on a road trip to a remote guesthouse to finish an unfinished script.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/A_Film_by_Aravind",
+      "director": "https://en.wikipedia.org/wiki/Sekhar_Suri",
+      "music_director": "",
+      "lead_actor": "https://en.wikipedia.org/wiki/Rajiv_Kanakala"
+    }
+  },
+  {
+    "movie_name": "Kanchanamala Cable TV",
+    "director": "Pardha Sarathi",
+    "producer": "Potluri SatyanarayanaK.V. Krishna RaoP.V.V.S.N. Murthy(Presents)",
+    "music_director": "K.M. Radha Krishnan",
+    "lyricist": "",
+    "cast": "SrikanthLakshmi Rai",
+    "release_year": 2005,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Kanchanamala Cable TVis a 2005 Indian Telugu-language comedy film directed by Pardha Sarathi and starringSrikanthand newcomerLakshmi Rai. Director Pardha Sarathi made his directorial debut with this film.The film was shot inKoduruandPoduruvillages.The film's shoot was almost completed in June 2005.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Kanchanamala_Cable_TV",
+      "director": "",
+      "music_director": "https://en.wikipedia.org/wiki/K.M._Radha_Krishnan",
+      "lead_actor": "https://en.wikipedia.org/wiki/Srikanth_(Telugu_actor)"
+    }
+  },
+  {
+    "movie_name": "Super",
+    "director": "Puri Jagannadh",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "Nagarjuna,Sonu Sood,Anushka Shetty,Ayesha Takia",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Super_(2005_film)",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Rendella Tharuvatha",
+    "director": "K. B. Anand",
+    "producer": "BVSR. Chowdary",
+    "music_director": "Seshu Kumar P.",
+    "lyricist": "",
+    "cast": "Gopichand LagadapatiDhanush.K.P, Sreeram Gokul",
+    "release_year": 2005,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Rendella Tharuvatha(English title:After Two Years; Telugu: రెండేళ్ళ తర్వాత ) is a 2005 Indian Telugu-languagethriller filmdirected by K. The film stars Sreeram Gokul, Danish K.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Rendella_Tharuvatha",
+      "director": "",
+      "music_director": "",
+      "lead_actor": "https://en.wikipedia.org/wiki/Gopichand_Lagadapati"
+    }
+  },
+  {
+    "movie_name": "Andhrudu",
+    "director": "Paruchuri Murali",
+    "producer": "M. L. Kumar Chowdary",
+    "music_director": "Kalyani Malik",
+    "lyricist": "",
+    "cast": "GopichandGowri Pandit",
+    "release_year": 2005,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Andhrudu(transl.'Andhra man') is a 2005 IndianTelugu-languageromanticaction drama filmwritten and directed by Paruchuri Murali and produced by M. Kumar Chowdary.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Andhrudu",
+      "director": "",
+      "music_director": "https://en.wikipedia.org/wiki/Kalyani_Malik",
+      "lead_actor": "https://en.wikipedia.org/wiki/Gopichand_(actor)"
+    }
+  },
+  {
+    "movie_name": "Adirindayya Chandram",
+    "director": "Srinivasa Reddy",
+    "producer": "Nukarapu Surya Prakasa Rao",
+    "music_director": "M. M. Srilekha",
+    "lyricist": "",
+    "cast": "SivajiLayaSangeethaMadhu Sharma",
+    "release_year": 2005,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Adirindayya Chandramis a 2005 Indian Telugu-language family drama film directed by Srinivasa Reddy and starringSivaji,Laya,SangeethaandMadhu Sharma. The film is an unofficial remake of the Kannada filmBisi Bisi(2004), which itself was based on the American filmThe Seven Year Itch(1955).The film was a box office success and ran for fifty days.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Adirindayya_Chandram",
+      "director": "",
+      "music_director": "https://en.wikipedia.org/wiki/M._M._Srilekha",
+      "lead_actor": "https://en.wikipedia.org/wiki/Sivaji_(Telugu_actor)"
+    }
+  },
+  {
+    "movie_name": "Mogudu Pellam O Dongodu",
+    "director": "Venky",
+    "producer": "Vakada Anjan Kumar",
+    "music_director": "Kabuli",
+    "lyricist": "",
+    "cast": "RajaShriya SaranBrahmanandam",
+    "release_year": 2005,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Mogudu Pellam O Dongodu(transl.Husband, wife, and a thief) is a 2005Telugufilm directed by Venky.The film has only 3 characters, which makes it different from the other films of its time. Sri Rama Chandra Murthy (Raja) weds Satyabhama (Shriya Saran) after falling in love.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Mogudu_Pellam_O_Dongodu",
+      "director": "",
+      "music_director": "",
+      "lead_actor": "https://en.wikipedia.org/wiki/Raja_Abel"
+    }
+  },
+  {
+    "movie_name": "Allari Bullodu",
+    "director": "K. Raghavendra Rao",
+    "producer": "Anil Kumar Koneru",
+    "music_director": "M. M. Keeravani",
+    "lyricist": "",
+    "cast": "NithiinTrishaRathi",
+    "release_year": 2005,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Allari Bulloduis a 2005 IndianTelugu-languageaction comedy filmstarsNithiin,TrishaandRathi. The film is directed byK.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Allari_Bullodu",
+      "director": "https://en.wikipedia.org/wiki/K._Raghavendra_Rao",
+      "music_director": "https://en.wikipedia.org/wiki/M._M._Keeravani",
+      "lead_actor": "https://en.wikipedia.org/wiki/Nithiin"
+    }
+  },
+  {
+    "movie_name": "Good Boy",
+    "director": "G. Nageswara Reddy",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "Rohit,Navneet Kaur",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Good Boymay refer to:",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Good_Boy_(2005_film)",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Political Rowdy",
+    "director": "Adi",
+    "producer": "Mohan Babu",
+    "music_director": "Sandeep Chowta",
+    "lyricist": "",
+    "cast": "Mohan BabuAbbasCharmme KaurPrakash RajAishwarya",
+    "release_year": 2005,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Political Rowdyis a 2005 IndianTelugu-language film directed by Adi Narayana.The film starsMohan Babu,Charmme Kaur,Prakash Raj, andAbbas.Mohan Babu, apart from starring in a lead role, also produced the film. The film is a remake of theTamilmovieAdi Thadi.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Political_Rowdy",
+      "director": "",
+      "music_director": "https://en.wikipedia.org/wiki/Sandeep_Chowta",
+      "lead_actor": "https://en.wikipedia.org/wiki/Mohan_Babu"
+    }
+  },
+  {
+    "movie_name": "Chatrapathi",
+    "director": "S. S. Rajamouli",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "Prabhas,Shriya Saran,Bhanupriya",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "ChatrapathiorChatrapathymay refer to:",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Chhatrapati_(film)",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Bhageeratha",
+    "director": "Rasool Ellore",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "Ravi Teja,Shriya Saran,Prakash Raj",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Bhagiratha(Sanskrit:भगीरथ,IAST:Bhagīratha) is a legendary king of theIkshvaku dynastyinHindu literature. He is best known for his legend of bringing the sacred riverGanges, personified as theHinduriver goddessGanga, fromheavenupon the earth, by performing a penance.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Bhageeratha_(film)",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Modati Cinema",
+    "director": "Kuchipudi Venkat",
+    "producer": "Kunduru Ramana Reddy",
+    "music_director": "Swaraj",
+    "lyricist": "",
+    "cast": "NavdeepPoonam Bajwa",
+    "release_year": 2005,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Modati Cinema(transl.First movie)  is a 2005 IndianTelugu-languageromanticdrama filmwritten and directed by Kuchipudi Venkat and starringNavdeepandPoonam Bajwa. It was directed by  to music by Swaraj.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Modati_Cinema",
+      "director": "",
+      "music_director": "",
+      "lead_actor": "https://en.wikipedia.org/wiki/Navdeep"
+    }
+  },
+  {
+    "movie_name": "Moguds Pellams",
+    "director": "Ranganath",
+    "producer": "Vemuri Ramakoteswara Rao",
+    "music_director": "S. Raj Kiran",
+    "lyricist": "",
+    "cast": "Sivaji RajaRathi",
+    "release_year": 2005,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Moguds Pellamsis a 2005 Indian Telugu language film directed by actorRanganathwho made his directorial debut and was his only directorial.The film starsSivaji RajaandRathi. Two strangers meet each other while traveling from their native place to find a job in the city.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Moguds_Pellams",
+      "director": "https://en.wikipedia.org/wiki/Ranganath_(actor)",
+      "music_director": "",
+      "lead_actor": "https://en.wikipedia.org/wiki/Sivaji_Raja"
+    }
+  },
+  {
+    "movie_name": "Seenugadu Chiranjeevi Fan",
+    "director": "Poosala Radha Krishna",
+    "producer": "Akula Sriramulu",
+    "music_director": "Siva Kakani",
+    "lyricist": "",
+    "cast": "Aakula Vijay VardhanAdin KhanMansi Pritam",
+    "release_year": 2005,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Seenugadu Chiranjeevi Fan(transl.the Seenu is the fan ofChiranjeevi)is a 2005 IndianTeluguromantic drama film directed by Poosala Radha Krishna and starring Akula Vijay and Adin Khan. Seenu (Akula Vijay Vardhan) is a responsible youngster and an ardent fan ofChiranjeevi.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Seenugadu_Chiranjeevi_Fan",
+      "director": "",
+      "music_director": "",
+      "lead_actor": "https://en.wikipedia.org/wiki/Mansi_Pritam"
+    }
+  },
+  {
+    "movie_name": "Vennela",
+    "director": "Deva Katta",
+    "producer": "Ravi VallabhaneniSachi PinagapaniChalapathi Mannuru",
+    "music_director": "Mahesh Shankar",
+    "lyricist": "",
+    "cast": "RajaParvati MeltonSharvanandRavi Varma",
+    "release_year": 2005,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Vennela(English:Moonlight) is a 2005Teluguromantic comedyfilm written and directed byDeva Kattain his directorial debut. The film starsRajaandParvati Melton, whileSharwanandandRavi Varmaplay supporting roles.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Vennela",
+      "director": "https://en.wikipedia.org/wiki/Deva_Katta",
+      "music_director": "https://en.wikipedia.org/wiki/Mahesh_Shankar",
+      "lead_actor": "https://en.wikipedia.org/wiki/Raja_(Telugu_actor)"
+    }
+  },
+  {
+    "movie_name": "Mahanandi",
+    "director": "V. Samudra",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "Sumanth,Srihari,Anushka Shetty",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Mahanandiis a village located east of theNallamala HillsofNandyal District,Andhra Pradesh, India. It is surrounded by forests.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Mahanandi_(film)",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Gowtam SSC",
+    "director": "P.A. Arun Prasad",
+    "producer": "Y Sonia Reddy",
+    "music_director": "Anoop Rubens",
+    "lyricist": "",
+    "cast": "NavdeepSindhu TolaniMadhu SharmaBhanupriya",
+    "release_year": 2005,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Gowtam SSCis a 2005 IndianTelugu-languagedrama filmdirected byP.A. Arun Prasad.Navdeep,Sindhu Tolani,Madhu SharmaandBhanupriyaplayed the lead roles.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Gowtam_SSC",
+      "director": "https://en.wikipedia.org/wiki/Arun_Prasad_P.A.",
+      "music_director": "https://en.wikipedia.org/wiki/Anoop_Rubens",
+      "lead_actor": "https://en.wikipedia.org/wiki/Navdeep"
+    }
+  },
+  {
+    "movie_name": "Pokiri",
+    "director": "Puri Jagannadh",
+    "producer": "Puri JagannadhManjula Ghattamaneni",
+    "music_director": "Mani Sharma",
+    "lyricist": "",
+    "cast": "Mahesh BabuIleana D'CruzPrakash Raj",
+    "release_year": 2006,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Pokiri(transl.Rogue) is a 2006 IndianTelugu-languageaction thriller filmwritten and directed byPuri Jagannadh. The film was produced by Jagannadh andManjula Ghattamaneniby their respective production companiesVaishno AcademyandIndira Productions.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Pokiri",
+      "director": "https://en.wikipedia.org/wiki/Puri_Jagannadh",
+      "music_director": "https://en.wikipedia.org/wiki/Mani_Sharma",
+      "lead_actor": "https://en.wikipedia.org/wiki/Mahesh_Babu"
+    }
+  },
+  {
+    "movie_name": "Bommarillu",
+    "director": "Bhaskar",
+    "producer": "Dil Raju",
+    "music_director": "Devi Sri Prasad",
+    "lyricist": "",
+    "cast": "SiddharthGeneliaPrakash Raj",
+    "release_year": 2006,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Bommarillu(transl.Toy House) (pronunciationⓘ) is a 2006 IndianTelugu-languageromantic comedyfamily dramafilm directed and co-written byBhaskarin his directorial debut, and produced byDil Raju. The film starsSiddharth,Genelia, andPrakash Raj.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Bommarillu",
+      "director": "https://en.wikipedia.org/wiki/Bhaskar_(director)",
+      "music_director": "https://en.wikipedia.org/wiki/Devi_Sri_Prasad",
+      "lead_actor": "https://en.wikipedia.org/wiki/Siddharth_(actor)"
+    }
+  },
+  {
+    "movie_name": "Vikramarkudu",
+    "director": "S. S. Rajamouli",
+    "producer": "M. L. Kumar Chowdary",
+    "music_director": "M. M. Keeravani",
+    "lyricist": "",
+    "cast": "Ravi TejaAnushka",
+    "release_year": 2006,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Vikramarkuduis a 2006 IndianTelugu-languagemasalafilm co-written and directed byS. Rajamouli, based on a story byV.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Vikramarkudu",
+      "director": "https://en.wikipedia.org/wiki/S._S._Rajamouli",
+      "music_director": "https://en.wikipedia.org/wiki/M._M._Keeravani",
+      "lead_actor": "https://en.wikipedia.org/wiki/Ravi_Teja"
+    }
+  },
+  {
+    "movie_name": "Style",
+    "director": "Raghava Lawrence",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "Raghava Lawrence,Prabhu Deva,Raja,Charmme,Kamalini Mukherjee",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Style,orstylesmay refer to:",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Style_(2006_film)",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Chukkallo Chandrudu",
+    "director": "Siva Ananth",
+    "producer": "Alexander VallabhaK. S. Rama Rao(presents)",
+    "music_director": "Chakri",
+    "lyricist": "",
+    "cast": "Akkineni Nageswara RaoSiddharthSadhaCharmme KaurSaloni Aswani",
+    "release_year": 2006,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Chukkallo Chandrudu(transl.Moon among the stars) is a 2006 IndianTelugu-languageromance filmdirected bySiva Ananthin his directorial debutIt is produced by Alexander Vallabha forCreative Commercials. The film starsAkkineni Nageswara Rao,Siddharth,Sadha,Charmme KaurandSaloni Aswani.The music is composed byChakri.Siddharth also co-wrote the  screenplay.Many scenes of this movie were shot in exotic locations aroundInnsbruckcity, Austria.Chukkallo Chandruduopened to critical acclaim, however due to competition from other successful Sankranti releases such asLakshmi,Style, andDevadasu, it emerged as a commercial failure at the box office.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Chukkallo_Chandrudu",
+      "director": "https://en.wikipedia.org/wiki/Siva_Ananth",
+      "music_director": "https://en.wikipedia.org/wiki/Chakri_(music_director)",
+      "lead_actor": "https://en.wikipedia.org/wiki/Akkineni_Nageswara_Rao"
+    }
+  },
+  {
+    "movie_name": "V. V. Vinayak",
+    "director": "Venkatesh Daggubati,Nayanthara,Charmy Kaur",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Gandrothu Veera Venkata Vinayaka Rao, better known asV. Vinayak(born 9 October 1974), is an Indian film director and screenwriter known for his work inTelugu cinema.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/V._V._Vinayak",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Happy",
+    "director": "A. Karunakaran",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "Allu Arjun,Genelia D'Souza",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Happinessis a complex and multifaceted mental state that encompasses a range of positive feelings, from contentment to intense joy. It is often associated with positive life experiences, such as achieving goals, spending time with loved ones, or engaging in enjoyable activities.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Happy_(2006_film)",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Ranam",
+    "director": "Amma Rajasekhar",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "Tottempudi Gopichand,Kamna Jethmalani,Biju Menon",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Ranammay refer to these Indian films:",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Ranam_(2006_film)",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Asadhyudu",
+    "director": "Anil Krishna",
+    "producer": "Vallurupalli Ramesh Babu",
+    "music_director": "Chakri",
+    "lyricist": "",
+    "cast": "Nandamuri Kalyan RamDiya",
+    "release_year": 2006,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Asadhyudu(transl.Impossible man) is a 2006 IndianTelugu-languageaction filmwritten and directed by Anil Krishna in his directorial debut. Produced by Vallurupalli Ramesh Babu under Maharishi Cinema banner, the film starsNandamuri Kalyan Ram,Diya,Chalapathi Rao, andRavi Kale.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Asadhyudu",
+      "director": "",
+      "music_director": "https://en.wikipedia.org/wiki/Chakri_(composer)",
+      "lead_actor": "https://en.wikipedia.org/wiki/Nandamuri_Kalyan_Ram"
+    }
+  },
+  {
+    "movie_name": "Hope",
+    "director": "Satish Kasetty",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "D. Ramanaidu,Kalyani",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Hopeis anoptimisticstate of mindthat is based on anexpectationof desirable outcomes with respect to events and circumstances in one's own life, or the world at large.As a verb, Merriam-Webster defineshopeas \"to expect with confidence\" or \"to cherish adesirewith anticipation\". Among its opposites are dejection,hopelessness, anddespair.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Hope_(2006_film)",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Rajababu",
+    "director": "Muppalaneni Shiva",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "Rajasekhar,Brahmanandam,Kondavalasa Lakshmana Rao",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Raja BabuorRajababu(lit.'Mr. Raja') may refer to:",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Rajababu_(2006_film)",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Sambhavami Yuge Yuge",
+    "director": "A. B. Raj",
+    "producer": "K. P. Kottarakkara",
+    "music_director": "M. S. Baburaj",
+    "lyricist": "",
+    "cast": "Prem Nazir, Vijayasree,Adoor Bhasi, K.P.Ummar,Jose PrakashPrameela",
+    "release_year": 1972,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Sambhavami Yuge Yuge(transl.I will come back millennium after millennium) is a 1972 IndianMalayalam-languagefilm, directed byA. Rajand produced by K.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Sambhavami_Yuge_Yuge_(2006_film)",
+      "director": "https://en.wikipedia.org/wiki/A._B._Raj",
+      "music_director": "https://en.wikipedia.org/wiki/M._S._Baburaj",
+      "lead_actor": "https://en.wikipedia.org/wiki/Prem_Nazir"
+    }
+  },
+  {
+    "movie_name": "Party",
+    "director": "Ravi Babu",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "Allari Naresh,Madhu Sharma,Shashank,Bramhanandam,Ravi Babu",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Apartyis a gathering of people who have been invited by ahostfor the purposes ofsocializing,conversation,recreation, or as part of afestivalor other commemoration or celebration of a special occasion. A party will often feature food andbeverages, and generally conversation, music, dancing, or other forms of entertainment.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Party_(2006_film)",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Raam",
+    "director": "N. Shankar",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "Nithiin,Genelia D'Souza",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "RaamorRAAMmay refer to:",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Raam_(2006_film)",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Premante Inte",
+    "director": "Ramana BV",
+    "producer": "Sravanthi Ravi Kishore",
+    "music_director": "Koti",
+    "lyricist": "",
+    "cast": "NavdeepPoonam Bajwa",
+    "release_year": 2006,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Premante Inthe(transl.This is How Love is) is a 2006 Indian Telugu-languageromantic dramamovie starringNavdeepandPoonam Bajwa, directed by Ramana BV. It is a remake of the Hindi movieSocha Na Tha(2005).",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Premante_Inte",
+      "director": "",
+      "music_director": "https://en.wikipedia.org/wiki/Koti_(composer)",
+      "lead_actor": "https://en.wikipedia.org/wiki/Navdeep"
+    }
+  },
+  {
+    "movie_name": "Pournami",
+    "director": "Prabhu Deva",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "Prabhas,Trisha Krishnan,Charmme",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Pournamimay refer to:",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Pournami_(2006_film)",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Sarada Saradaga",
+    "director": "S. V. Krishna Reddy",
+    "producer": "G. V. Prasad",
+    "music_director": "S. V. Krishna Reddy",
+    "lyricist": "",
+    "cast": "Rajendra PrasadSrikanthSindhu TolaniSiva BalajiRuthikaPranathi",
+    "release_year": 2006,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Sarada Saradaga(transl.Funny funnily) is a 2006Telugu-languagecomedy film, produced by G.V.Prasad on Damini Entertainments Pvt Ltd banner and directed byS. Krishna Reddy, who also provided film's screenplay and music.The film's star cast includesRajendra Prasad,Srikanth,Sindhu Tolani,Siva Balaji,Ruthika, andPranathi.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Sarada_Saradaga",
+      "director": "https://en.wikipedia.org/wiki/S._V._Krishna_Reddy",
+      "music_director": "",
+      "lead_actor": "https://en.wikipedia.org/wiki/Rajendra_Prasad_(actor)"
+    }
+  },
+  {
+    "movie_name": "Veerabhadra",
+    "director": "A.S. Ravi Kumar",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "Nandamuri Balakrishna,Tanushree Dutta,Sada",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Virabhadra(Sanskrit:वीरभद्र,romanized:Vīrabhadra,lit.'auspicious hero'),also renderedVeerabhadra, is a fierce form of theHindugodShiva.He is created by the wrath of Shiva, when the deity hurls a lock of his matted hair upon the ground, upon hearing of the self-immolation of his consort,Sati, at theDaksha yajna. He appears in thePuranasas a vengeful being, attacking the deities who had attended the Daksha yajna withBhadrakali.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Veerabhadra_(film)",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Manodu",
+    "director": "Priyadarshini Ram",
+    "producer": "Siddhartha & Sarada.",
+    "music_director": "Prasanth K.",
+    "lyricist": "",
+    "cast": "BharatRadhika JoshiPriyadarshini Ram",
+    "release_year": 2006,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Manodu(transl.One of us) is a 2006 IndianTeluguaction-drama film directed byPriyadarshini Ramin his directorial debut and starring Bharat, Radhika and himself. The film was released on 24 February 2006.Priyadarshini RamwonNandi Special Jury Awardfor this film (2006).",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Manodu",
+      "director": "https://en.wikipedia.org/wiki/Priyadarshini_Ram",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Kithakithalu",
+    "director": "E. V. V. Satyanarayana",
+    "producer": "E. V. V. Satyanarayana",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "Allari NareshGeetha SinghMadhu Shalini",
+    "release_year": 2006,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Kithakithalu(transl.Tickles) is a 2006 Indian Telugu-languagecomedy dramafilm directed, written, and produced byE. Satyanarayana.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Kithakithalu",
+      "director": "https://en.wikipedia.org/wiki/E._V._V._Satyanarayana",
+      "music_director": "",
+      "lead_actor": "https://en.wikipedia.org/wiki/Allari_Naresh"
+    }
+  },
+  {
+    "movie_name": "Evandoi Srivaru",
+    "director": "E. Satti Babu",
+    "producer": "M. Dasaratha Raju",
+    "music_director": "Srikanth DevaDeva(unc., 1 song)",
+    "lyricist": "",
+    "cast": "SrikanthSnehaNikita Thukral",
+    "release_year": 2006,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Evandoi Srivaruis a 2006 IndianTelugu-languagedrama filmdirected by Satti Babu and produced by M. Dasaratha Raju starringSrikanth,SnehaandNikita Thukralin the lead roles.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Evandoi_Srivaru",
+      "director": "",
+      "music_director": "https://en.wikipedia.org/wiki/Srikanth_Deva",
+      "lead_actor": "https://en.wikipedia.org/wiki/Meka_Srikanth"
+    }
+  },
+  {
+    "movie_name": "Godavari",
+    "director": "Sekhar Kammula",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "Sumanth,Kamalinee Mukherjee",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "TheGodavari(IAST:Godāvarī,IPA:[ɡoːd̪ɑːʋɐɾiː]) isIndia's second longest river after theGanges River, and drains the third largestbasinin India, covering about 10% of the total geographical area.Itssourceis inTrimbakeshwar,Nashik,and Maharashtra.It flows east for 1,465 kilometres (910 mi), draining the states ofMaharashtra(48.6%),Telangana(18.8%),Andhra Pradesh(4.5%),Chhattisgarh(10.9%), andOdisha(5.7%). The river ultimately empties into theBay of Bengalthrough an extensive network of distributaries.Its 312,812 km2(120,777 sq mi) drainage basin is one of the largest in theIndian subcontinent, with only theGangaandIndusrivers having a larger drainage basin.In terms of length, catchment area and discharge, the Godavari is the largest in peninsular India, and had been dubbed as theDakshina Ganga(SouthernGanges).",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Godavari_(2006_film)",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Teja",
+    "director": "Krishna Bhagavaan,Tanikella Bharani,Telangana Shakuntala",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Teja_(film_director)",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Sri Krishna 2006",
+    "director": "V. Vijayendra Prasad",
+    "producer": "D. Ramanaidu",
+    "music_director": "M. M. Srilekha",
+    "lyricist": "",
+    "cast": "SrikanthVenuRamya KrishnaGowri Munjal",
+    "release_year": 2006,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Sri Krishna 2006is a 2006 IndianTelugu-language film directed byVijayendra Prasadand produced byD. The film starsSrikanth,Venu,Ramya KrishnaandGowri Munjal.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Sri_Krishna_2006",
+      "director": "https://en.wikipedia.org/wiki/V._Vijayendra_Prasad",
+      "music_director": "https://en.wikipedia.org/wiki/M._M._Srilekha",
+      "lead_actor": "https://en.wikipedia.org/wiki/Srikanth_(Telugu_actor)"
+    }
+  },
+  {
+    "movie_name": "Astram",
+    "director": "Suresh Krishna",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "Vishnu Manchu,Anushka Shetty,Jackie Shroff,Rahul Dev",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Astram_(film)",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
+    }
+  },
+  {
+    "movie_name": "Ashok",
+    "director": "Surender Reddy",
+    "producer": "",
+    "music_director": "",
+    "lyricist": "",
+    "cast": "Jr. NTR,Sameera Reddy,Prakash Raj,Sonu Sood",
+    "release_year": 0,
+    "songs_list": [],
+    "awards": [],
+    "imdb_rating": null,
+    "interesting_facts": "Ashokis a given name.",
+    "wikipedia_links": {
+      "movie": "https://en.wikipedia.org/wiki/Ashok_(film)",
+      "director": "",
+      "music_director": "",
+      "lead_actor": ""
     }
   }
 ]

@@ -80,3 +80,7 @@ torch_cache/
 *.sqlite
 *.db
 
+
+.venv/
+venv/
+__pycache__/
