@@ -1,191 +1,102 @@
-🎬 TFI ChitraVaani
-Tollywood Movie Knowledge Assistant (RAG-based)
-🏆 Hackathon-2 Project
-📌 Problem Statement
+# 🎬 TFI ChitraVaani
 
-Most AI chatbots answer questions using general internet knowledge and often hallucinate incorrect facts, especially when asked about specific domains like regional cinema.
+A RAG-based Tollywood movie knowledge assistant. Hackathon-2 project.
 
-For hackathons and real-world applications, this creates:
+## 🔗 Live Demo
 
-❌ Misinformation
+**[Open TFI ChitraVaani](https://tfi-chitravaani-laxman.streamlit.app/)**
 
-❌ Lack of trust
+The app may take a moment to wake up if it hasn't been used recently.
 
-❌ No clear data source
+## 📌 Problem
 
-💡 Solution Overview
+General AI chatbots can give wrong facts about specific topics such as regional cinema, often without showing a source.
 
-TFI ChitraVaani is a Retrieval-Augmented Generation (RAG) based web application that answers questions strictly from a curated Tollywood movie dataset.
+## 💡 Solution
 
-The system:
+TFI ChitraVaani answers questions using a curated Tollywood movie dataset. It retrieves the relevant movie, answers from that content, and declines when the information is not in the dataset.
 
-Retrieves relevant movie information from a local dataset
+## 🎯 Features
 
-Generates answers only from retrieved content
+- Semantic search with sentence-transformers
+- Answers using a local Hugging Face model (FLAN-T5 small), with no paid LLM API
+- Checks that reduce made-up answers
+- Source display
+- Simple Streamlit interface
 
-Explicitly refuses to answer when information is not available
+## 🧠 How It Works
 
-🛡️ Zero hallucination by design
+```text
+User question
+    ↓
+Semantic retrieval (sentence-transformers)
+    ↓
+Relevant movie details
+    ↓
+Prompt and validation
+    ↓
+Answer, or "not available"
+```
 
-🎯 Key Features
+## 📊 Dataset
 
-🎬 Domain-specific Tollywood movie knowledge
+Movie records include name, director, producer, music director, lyricist, cast, release year, songs, awards, IMDb rating, interesting facts and Wikipedia links.
 
-📚 Curated, structured dataset
+## 🧪 Example Questions
 
-🔍 FAISS-based semantic retrieval
+- Who directed Baahubali: The Beginning?
+- List songs from Baahubali: The Beginning
+- Who composed the music for Baahubali: The Beginning?
 
-🤖 Offline HuggingFace LLM (no APIs)
+For a question outside the dataset, such as "Who directed Titanic?", the expected reply is:
 
-❌ No external web search
+> The requested information is not available in the provided dataset.
 
-🛡️ Strict hallucination prevention
+## 🛠️ Tech Stack
 
-🧾 Transparent source display
+| Component | Technology |
+|-----------|------------|
+| Language | Python 3.12 |
+| UI | Streamlit |
+| Embeddings | sentence-transformers |
+| LLM | FLAN-T5 small (Hugging Face Transformers) |
+| Hosting | Streamlit Community Cloud |
 
-🎨 Clean, interactive Streamlit UI
+## 🗂️ Project Structure
 
-🧠 How It Works (RAG Pipeline)
-User Question
-     ↓
-Semantic Retrieval (FAISS)
-     ↓
-Relevant Movie Documents
-     ↓
-Strict Prompt + Validation
-     ↓
-Answer OR Explicit Denial
-
-🔒 Hallucination Control
-
-The system checks whether the queried movie exists in the dataset
-
-If not, it responds with:
-
-The requested information is not available in the provided dataset.
-
-🗂️ Project Structure
+```text
 tfi-chitravaani/
-│
 ├── app.py                  # Streamlit UI
-│
 ├── data/
-│   └── movies.json         # Curated Tollywood dataset
-│
+│   └── movies.json         # Movie dataset
 ├── rag/
-│   ├── __init__.py
-│   └── rag_pipeline.py     # RAG logic (retrieval + generation)
-│
-├── venv/
+│   └── rag_pipeline.py     # Retrieval and answer generation
+├── scripts/
+│   └── scrape_wikipedia.py # Data collection
+├── requirements.txt
 └── README.md
+```
 
-📊 Dataset Details
+## ▶️ Run Locally
 
-Each movie document contains structured fields such as:
-
-Movie name
-
-Director
-
-Producer
-
-Music director
-
-Lyricist
-
-Cast
-
-Release year
-
-Songs list
-
-Awards
-
-IMDb rating
-
-Interesting facts
-
-Wikipedia links
-
-⚠️ The assistant never answers beyond this dataset.
-
-🧪 Example Questions (Valid)
-
-Who directed Baahubali: The Beginning?
-
-List songs from Baahubali: The Beginning
-
-What awards did Baahubali: The Beginning win?
-
-Who composed the music for Baahubali: The Beginning?
-
-❌ Invalid (Hallucination Test)
-
-What is the budget of Avatar?
-
-Who directed Titanic?
-
-➡️ Correct response:
-
-The requested information is not available in the provided dataset.
-
-🛠️ Tech Stack
-Component	Technology
-Language	Python
-UI	Streamlit
-Vector DB	FAISS
-Embeddings	sentence-transformers
-LLM	HuggingFace (FLAN-T5)
-Framework	LangChain (modern LCEL usage)
-▶️ How to Run the Project
-1️⃣ Create virtual environment
-python3 -m venv venv
-source venv/bin/activate
-
-2️⃣ Install dependencies
-pip install streamlit langchain langchain-core langchain-community \
-            sentence-transformers transformers torch faiss-cpu
-
-3️⃣ Run the app
+```bash
+git clone -b v2 https://github.com/laxmanreddy15/tfi-chitravaani.git
+cd tfi-chitravaani
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
 streamlit run app.py
+```
 
+Then open http://localhost:8501. The first run downloads the models.
 
-Open:
+## 🚀 Future Improvements
 
-http://localhost:8501
+- Add more Tollywood movies
+- Telugu language support
+- Movie cards with posters
+- Confidence scores for answers
 
-🏆 Why This Project Stands Out
+## 🙌 Team
 
-✅ Fully offline (no API dependency)
-
-✅ Deterministic hallucination prevention
-
-✅ Transparent source attribution
-
-✅ Clean architecture
-
-✅ Easy to extend with more movies
-
-✅ Hackathon-friendly & explainable
-
-🎤 One-Line Hackathon Pitch
-
-“TFI ChitraVaani is a fully offline RAG-based assistant that answers Tollywood movie questions strictly from a curated dataset, eliminating hallucinations through deterministic validation.”
-
-🚀 Future Enhancements
-
-Add more Tollywood movies
-
-Telugu language support
-
-Movie info cards with posters
-
-Confidence scoring for answers
-
-Deployment on Streamlit Cloud
-
-🙌 Team / Author
-
-Lakshman Reddy Patlolla
-Bhavitha 
-B.Tech CSE | Hackathon-2 Participant
+Lakshman Reddy Patlolla and Bhavitha, B.Tech CSE
